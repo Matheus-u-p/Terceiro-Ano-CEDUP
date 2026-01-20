@@ -1,0 +1,135 @@
+/* style/listar.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+table {
+    width: 95%;
+    max-width: 1200px;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th.titulo {
+    background-color: #1a1a1a;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.2em;
+    letter-spacing: 1px;
+}
+
+th.titulo h2 {
+    color: #ffffff;
+    margin: 0;
+    font-weight: 500;
+}
+
+th {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    font-weight: 500;
+    border: 1px solid #333;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #333;
+    background-color: #1e1e1e;
+    transition: background-color 0.2s ease;
+}
+
+tr:hover td {
+    background-color: #252525;
+}
+
+td.id {
+    font-weight: bold;
+    color: #4a6fa5;
+}
+
+td.editar a img {
+    filter: invert(0.7);
+    transition: all 0.2s ease;
+}
+
+td.editar a:hover img {
+    filter: invert(1) brightness(1.2);
+    transform: scale(1.1);
+}
+
+td.excluir a img {
+    filter: invert(0.7);
+    transition: all 0.2s ease;
+}
+
+td.excluir a:hover img {
+    filter: invert(1) brightness(1.2) sepia(1) hue-rotate(300deg);
+    transform: scale(1.1);
+}
+
+/* Botão VOLTAR */
+form.botao_voltar {
+    width: 95%;
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+form.botao_voltar input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: transparent;
+    border: 2px solid #4a6fa5;
+    color: #4a6fa5;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+form.botao_voltar input[type="submit"]:hover {
+    background-color: rgba(74, 111, 165, 0.1);
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    th, td {
+        padding: 8px 6px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    th, td {
+        padding: 6px 4px;
+        font-size: 0.8em;
+    }
+    
+    td.editar a img, 
+    td.excluir a img {
+        width: 20px;
+        height: 20px;
+    }
+}

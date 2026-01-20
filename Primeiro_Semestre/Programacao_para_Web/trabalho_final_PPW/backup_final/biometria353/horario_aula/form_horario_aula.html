@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FingerPass</title>
+    <link rel="icon" type="image/png" href="../img/FingerPass.png">
+    <link rel="stylesheet" href="../style/form_cadastro.css">
+
+</head>
+<body>
+
+<div class="form-container">
+    
+    <h1>Cadastrar Horarios de Aula</h1>
+
+    <form action="../horario_aula/cadastro_horario_aula.php" method="post">
+
+        <fieldset>
+            <legend>Dia da Semana:</legend>
+            <label> <input type="radio" name="dia_semana" value="2" required> Segunda-Feira </label> 
+            <label> <input type="radio" name="dia_semana" value="3" required> Terça-Feira </label> 
+            <label> <input type="radio" name="dia_semana" value="4" required> Quarta-Feira </label> 
+            <label> <input type="radio" name="dia_semana" value="5" required> Quinta-Feira </label>
+            <label> <input type="radio" name="dia_semana" value="6" required> Sexta-Feira </label> 
+        </fieldset><br>
+
+        <fieldset>
+            <legend>Hora de Início:</legend>
+            <label> <input type="radio" name="hora_inicio" value="07:45:00" required> 07:45 </label> 
+            <label> <input type="radio" name="hora_inicio" value="08:30:00" required> 08:30 </label> 
+            <label> <input type="radio" name="hora_inicio" value="13:15:00" required> 13:15 </label>
+            <label> <input type="radio" name="hora_inicio" value="14:00:00" required> 14:00 </label> 
+        </fieldset><br>
+
+        <fieldset>
+            <legend>Hora de Início:</legend>
+            <label> <input type="radio" name="hora_fim" value="11:45:00" required> 11:45 </label> 
+            <label> <input type="radio" name="hora_fim" value="12:30:00" required> 12:30 </label> 
+            <label> <input type="radio" name="hora_fim" value="16:30:00" required> 16:30 </label>
+            <label> <input type="radio" name="hora_fim" value="17:15:00" required> 17:15 </label>
+        </fieldset><br>
+
+    <input type="submit" value="ENVIAR">
+</form>
+<input type="submit" value="VOLTAR" onclick="window.location.href='../inicio/tela_inicial_admin.html';" class="btn-voltar">
+</div>
+
+</body>
+</html>

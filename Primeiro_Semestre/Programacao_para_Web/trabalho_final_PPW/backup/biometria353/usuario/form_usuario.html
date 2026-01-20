@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOE</title>
+    <link rel="stylesheet" href="../style/form_cadastro.css">
+
+</head>
+<body>
+
+<div>
+    
+    <h1>USUARIOS</h1>
+
+    <form action="../usuario/cadastro_usuario.php" method="post">
+
+        <input type="text" name="email" placeholder="Digite seu email:" required><br>
+        <input type="password" name="senha" placeholder="Digite sua senha:" required><br>
+
+        <fieldset>
+            <legend>Tipo:</legend>
+            <label> <input type="radio" name="tipo" value="A" required> Administrador </label> 
+            <label> <input type="radio" name="tipo" value="P" required> Professor </label> 
+        </fieldset>
+
+    <input type="submit" value="ENVIAR">
+</form>
+
+</div>
+
+</body>
+</html>

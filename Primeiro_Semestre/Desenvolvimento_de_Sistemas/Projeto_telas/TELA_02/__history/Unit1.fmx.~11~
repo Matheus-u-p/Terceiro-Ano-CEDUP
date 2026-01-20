@@ -1,0 +1,756 @@
+object FormConsultaCliente: TFormConsultaCliente
+  Left = 0
+  Top = 0
+  Caption = 'Consulta a Cliente'
+  ClientHeight = 844
+  ClientWidth = 900
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object LayoutPrincipal: TLayout
+    Align = Client
+    Size.Width = 900.000000000000000000
+    Size.Height = 844.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object LabelBasico: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 40.000000000000000000
+      Size.Width = 103.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Basico <f2>'
+    end
+    object LabelCodigo: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 70.000000000000000000
+      Size.Width = 40.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'C'#243'digo'
+    end
+    object edtCodigo: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '000345'
+      Position.X = 70.000000000000000000
+      Position.Y = 65.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCadastradoEm: TLabel
+      Position.X = 180.000000000000000000
+      Position.Y = 70.000000000000000000
+      Size.Width = 82.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cadastrado em'
+    end
+    object edtCadastradoEm: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '28/2/2005'
+      Position.X = 270.000000000000000000
+      Position.Y = 65.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelUltimaAlteracao: TLabel
+      Position.X = 380.000000000000000000
+      Position.Y = 70.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Ultima altera'#231#227'o'
+    end
+    object edtUltimaAlteracao: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '26/12/07 08:39'
+      Position.X = 480.000000000000000000
+      Position.Y = 65.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object edtResponsavel: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'Franciele'
+      Position.X = 600.000000000000000000
+      Position.Y = 65.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LineSeparador: TLine
+      LineType = Diagonal
+      Position.X = 10.000000000000000000
+      Position.Y = 100.000000000000000000
+      Size.Width = 880.000000000000000000
+      Size.Height = 1.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object btnLimiteCompras: TButton
+      Position.X = 380.000000000000000000
+      Position.Y = 102.000000000000000000
+      Size.Width = 70.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+      Text = '<f4>'
+      TextSettings.Trimming = None
+      OnClick = btnLimiteComprasClick
+    end
+    object LabelNome: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 141.000000000000000000
+      Size.Width = 35.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Nome'
+    end
+    object edtNome: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'Jurandi Dalabeneta'
+      Position.X = 70.000000000000000000
+      Position.Y = 131.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelDataNasc: TLabel
+      Position.X = 380.000000000000000000
+      Position.Y = 141.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Data nasc.'
+    end
+    object edtDataNasc: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '15/05/1980'
+      Position.X = 470.000000000000000000
+      Position.Y = 131.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelLimiteDisp: TLabel
+      Position.X = 580.000000000000000000
+      Position.Y = 141.000000000000000000
+      Size.Width = 60.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Dispon'#237'vel'
+    end
+    object edtLimiteDisponivel: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'R$ 0,00'
+      Position.X = 650.000000000000000000
+      Position.Y = 131.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCPF: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 170.000000000000000000
+      Size.Width = 25.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'CPF'
+    end
+    object edtCPF: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 70.000000000000000000
+      Position.Y = 160.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelRG: TLabel
+      Position.X = 230.000000000000000000
+      Position.Y = 170.000000000000000000
+      Size.Width = 20.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'RG'
+    end
+    object edtRG: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 260.000000000000000000
+      Position.Y = 160.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelEndereco: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 198.000000000000000000
+      Size.Width = 63.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Endere'#231'o'
+    end
+    object edtEndereco: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'Rua Henrique Schneider Jr., 165'
+      Position.X = 70.000000000000000000
+      Position.Y = 189.000000000000000000
+      Size.Width = 350.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object cbResidenciaPropria: TCheckBox
+      IsChecked = True
+      Position.X = 430.000000000000000000
+      Position.Y = 189.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Resid. pr'#243'pria'
+    end
+    object LabelTempoResidencia: TLabel
+      Position.X = 550.000000000000000000
+      Position.Y = 199.000000000000000000
+      Size.Width = 45.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Tempo'
+    end
+    object edtTempoResidencia: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 600.000000000000000000
+      Position.Y = 189.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelAnosResidencia: TLabel
+      Position.X = 658.000000000000000000
+      Position.Y = 199.000000000000000000
+      Size.Width = 39.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'anos'
+    end
+    object LabelCEP: TLabel
+      Position.X = 11.000000000000000000
+      Position.Y = 227.000000000000000000
+      Size.Width = 25.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'CEP'
+    end
+    object edtCEP: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '89227-450'
+      Position.X = 70.000000000000000000
+      Position.Y = 217.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelBairro: TLabel
+      Position.X = 187.000000000000000000
+      Position.Y = 227.000000000000000000
+      Size.Width = 35.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Bairro'
+    end
+    object edtBairro: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'Iririu'
+      Position.X = 230.000000000000000000
+      Position.Y = 217.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCidade: TLabel
+      Position.X = 388.000000000000000000
+      Position.Y = 227.000000000000000000
+      Size.Width = 42.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cidade'
+    end
+    object edtCidade: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = 'Joinville'
+      Position.X = 430.000000000000000000
+      Position.Y = 217.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelUF: TLabel
+      Position.X = 597.000000000000000000
+      Position.Y = 227.000000000000000000
+      Size.Width = 15.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'UF'
+    end
+    object cbUF: TComboBox
+      Items.Strings = (
+        'AC'
+        'AL'
+        'AP'
+        'AM'
+        'BA'
+        'CE'
+        'DF'
+        'ES'
+        'GO'
+        'MA'
+        'MT'
+        'MS'
+        'MG'
+        'PA'
+        'PB'
+        'PR'
+        'PE'
+        'PI'
+        'RJ'
+        'RN'
+        'RS'
+        'RO'
+        'RR'
+        'SC'
+        'SP'
+        'SE'
+        'TO')
+      ItemIndex = 23
+      Position.X = 620.000000000000000000
+      Position.Y = 217.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelTelefone: TLabel
+      Position.X = 17.000000000000000000
+      Position.Y = 260.000000000000000000
+      Size.Width = 45.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Telefone'
+    end
+    object edtTelefone: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '(47) 3437-1087'
+      Position.X = 70.000000000000000000
+      Position.Y = 250.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCelular: TLabel
+      Position.X = 202.000000000000000000
+      Position.Y = 260.000000000000000000
+      Size.Width = 40.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Celular'
+    end
+    object edtCelular: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 250.000000000000000000
+      Position.Y = 250.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelEstadoCivil: TLabel
+      Position.X = 387.000000000000000000
+      Position.Y = 260.000000000000000000
+      Size.Width = 65.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Estado civil'
+    end
+    object cbEstadoCivil: TComboBox
+      Items.Strings = (
+        'Solteiro'
+        'Casado'
+        'Divorciado'
+        'Vi'#195#186'vo'
+        'Separado')
+      ItemIndex = 1
+      Position.X = 460.000000000000000000
+      Position.Y = 250.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelPai: TLabel
+      Position.X = 44.000000000000000000
+      Position.Y = 293.000000000000000000
+      Size.Width = 20.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Pai'
+    end
+    object edtPai: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 72.000000000000000000
+      Position.Y = 283.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelMae: TLabel
+      Position.X = 380.000000000000000000
+      Position.Y = 293.000000000000000000
+      Size.Width = 40.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Mae'
+    end
+    object edtMae: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 420.000000000000000000
+      Position.Y = 283.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelNaturalidade: TLabel
+      Position.X = 17.000000000000000000
+      Position.Y = 326.000000000000000000
+      Size.Width = 65.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Naturalidade'
+    end
+    object edtNaturalidade: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 80.000000000000000000
+      Position.Y = 316.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelEmpresaTrab: TLabel
+      Position.X = 17.000000000000000000
+      Position.Y = 359.000000000000000000
+      Size.Width = 85.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Empresa trab.'
+    end
+    object edtEmpresaTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 110.000000000000000000
+      Position.Y = 349.000000000000000000
+      Size.Width = 250.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCargo: TLabel
+      Position.X = 368.000000000000000000
+      Position.Y = 359.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cargo/atividade'
+    end
+    object edtCargo: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 460.000000000000000000
+      Position.Y = 349.000000000000000000
+      Size.Width = 250.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelEnderecoTrab: TLabel
+      Position.X = 23.000000000000000000
+      Position.Y = 382.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Endere'#231'o trab.'
+    end
+    object edtEnderecoTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 110.000000000000000000
+      Position.Y = 382.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object cbComprovado: TCheckBox
+      IsChecked = True
+      Position.X = 418.000000000000000000
+      Position.Y = 382.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Comprovado?'
+    end
+    object LabelBairroTrab: TLabel
+      Position.X = 37.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 35.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Bairro'
+    end
+    object edtBairroTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 80.000000000000000000
+      Position.Y = 415.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelCidadeTrab: TLabel
+      Position.X = 240.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 42.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cidade'
+    end
+    object edtCidadeTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 290.000000000000000000
+      Position.Y = 415.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelUFTrab: TLabel
+      Position.X = 448.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 15.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'UF'
+    end
+    object cbUFTrab: TComboBox
+      Items.Strings = (
+        'AC'
+        'AL'
+        'AP'
+        'AM'
+        'BA'
+        'CE'
+        'DF'
+        'ES'
+        'GO'
+        'MA'
+        'MT'
+        'MS'
+        'MG'
+        'PA'
+        'PB'
+        'PR'
+        'PE'
+        'PI'
+        'RJ'
+        'RN'
+        'RS'
+        'RO'
+        'RR'
+        'SC'
+        'SP'
+        'SE'
+        'TO')
+      ItemIndex = 23
+      Position.X = 470.000000000000000000
+      Position.Y = 415.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelTempoTrab: TLabel
+      Position.X = 528.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Tempo'
+    end
+    object edtTempoTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 572.000000000000000000
+      Position.Y = 415.000000000000000000
+      Size.Width = 40.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelAnosTrab: TLabel
+      Position.X = 715.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 35.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'anos'
+    end
+    object LabelMesesTrab: TLabel
+      Position.X = 620.000000000000000000
+      Position.Y = 425.000000000000000000
+      Size.Width = 35.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'meses'
+    end
+    object edtMesesTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 663.000000000000000000
+      Position.Y = 415.000000000000000000
+      Size.Width = 40.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelTelefoneTrab: TLabel
+      Position.X = 27.000000000000000000
+      Position.Y = 458.000000000000000000
+      Size.Width = 45.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Telefone'
+    end
+    object edtTelefoneTrab: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 80.000000000000000000
+      Position.Y = 448.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object LabelRendaMensal: TLabel
+      Position.X = 215.000000000000000000
+      Position.Y = 458.000000000000000000
+      Size.Width = 75.000000000000000000
+      Size.Height = 15.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Renda mensal'
+    end
+    object edtRendaMensal: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 298.000000000000000000
+      Position.Y = 448.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 25.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object btnRetornar: TButton
+      Position.X = 730.000000000000000000
+      Position.Y = 690.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Retornar (ESC)'
+      TextSettings.Trimming = None
+      OnClick = btnRetornarClick
+    end
+    object Label1: TLabel
+      Position.X = 10.000000000000000000
+      Position.Y = 110.000000000000000000
+      Text = 'Avalista'
+      TabOrder = 0
+    end
+    object Edit1: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 1
+      Position.X = 70.000000000000000000
+      Position.Y = 105.000000000000000000
+    end
+    object Edit2: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 2
+      Position.X = 650.000000000000000000
+      Position.Y = 105.000000000000000000
+    end
+    object Label2: TLabel
+      Position.X = 550.000000000000000000
+      Position.Y = 110.000000000000000000
+      Text = 'Limite de compras'
+      TabOrder = 3
+    end
+    object Edit3: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 13
+      Position.X = 80.000000000000000000
+      Position.Y = 481.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit4: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 12
+      Position.X = 80.000000000000000000
+      Position.Y = 511.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit5: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 11
+      Position.X = 80.000000000000000000
+      Position.Y = 541.000000000000000000
+    end
+    object Edit6: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 10
+      Position.X = 80.000000000000000000
+      Position.Y = 571.000000000000000000
+    end
+    object Edit7: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 9
+      Position.X = 80.000000000000000000
+      Position.Y = 601.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit8: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 8
+      Position.X = 80.000000000000000000
+      Position.Y = 631.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit9: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 7
+      Position.X = 80.000000000000000000
+      Position.Y = 661.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit10: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 6
+      Position.X = 80.000000000000000000
+      Position.Y = 691.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit11: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 5
+      Position.X = 80.000000000000000000
+      Position.Y = 721.000000000000000000
+      Size.Width = 210.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Edit12: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 4
+      Position.X = 190.000000000000000000
+      Position.Y = 601.000000000000000000
+    end
+  end
+end

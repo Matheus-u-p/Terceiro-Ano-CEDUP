@@ -1,0 +1,174 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 401
+  ClientWidth = 653
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 104.000000000000000000
+    Position.Y = 40.000000000000000000
+    Size.Width = 441.000000000000000000
+    Size.Height = 25.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 24.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = 'Testando Convers'#245'es de Valores'
+    TabOrder = 4
+  end
+  object edtNome: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 8
+    Position.X = 128.000000000000000000
+    Position.Y = 80.000000000000000000
+    Size.Width = 417.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label2: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 79.000000000000000000
+    Position.Y = 80.000000000000000000
+    Size.Width = 41.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00060000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Nome:'
+    TabOrder = 3
+  end
+  object Label3: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 63.000000000000000000
+    Position.Y = 110.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00060000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Ano Nasc:'
+    TabOrder = 2
+  end
+  object Label4: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 48.000000000000000000
+    Position.Y = 140.000000000000000000
+    Size.Width = 72.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00060000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Qtde Filhos:'
+    TabOrder = 1
+  end
+  object Label5: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 311.000000000000000000
+    Position.Y = 110.000000000000000000
+    Size.Width = 53.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00060000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Sal'#225'rio:'
+    TabOrder = 0
+  end
+  object edtANasc: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 6
+    Position.X = 128.000000000000000000
+    Position.Y = 110.000000000000000000
+    Size.Width = 173.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtQFil: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 5
+    Position.X = 128.000000000000000000
+    Position.Y = 140.000000000000000000
+    Size.Width = 173.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtSalario: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 7
+    Position.X = 372.000000000000000000
+    Position.Y = 110.000000000000000000
+    Size.Width = 173.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Panel1: TPanel
+    Position.X = 128.000000000000000000
+    Position.Y = 224.000000000000000000
+    Size.Width = 417.000000000000000000
+    Size.Height = 129.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 9
+    object lbDescricao: TLabel
+      StyledSettings = [Family, FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 56.000000000000000000
+      Size.Width = 401.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 14.000000000000000000
+      TextSettings.Font.StyleExt = {00060000000000000004000000}
+      TextSettings.HorzAlign = Center
+      Text = 'Descri'#231#227'o'
+      TabOrder = 0
+    end
+  end
+  object Panel2: TPanel
+    Position.X = 136.000000000000000000
+    Position.Y = 175.000000000000000000
+    Size.Width = 401.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 10
+    object btnCalcular: TButton
+      Position.X = 8.000000000000000000
+      Position.Y = 11.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Text = 'Calcular'
+      OnClick = btnCalcularClick
+    end
+    object btnSair: TButton
+      Position.X = 302.000000000000000000
+      Position.Y = 11.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 11
+      Text = 'Sair'
+    end
+    object btnTela02: TButton
+      Position.X = 106.000000000000000000
+      Position.Y = 11.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 10
+      Text = 'Tela 02'
+    end
+    object btnTela03: TButton
+      Position.X = 204.000000000000000000
+      Position.Y = 11.000000000000000000
+      Size.Width = 90.000000000000000000
+      Size.Height = 22.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 9
+      Text = 'Tela 03'
+    end
+  end
+end

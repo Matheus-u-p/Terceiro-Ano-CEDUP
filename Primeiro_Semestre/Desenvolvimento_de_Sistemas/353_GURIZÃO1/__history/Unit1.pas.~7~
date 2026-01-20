@@ -1,0 +1,88 @@
+unit Unit1;
+
+interface
+
+uses
+  System.SysUtils, System.Types, System.UITypes, System.Classes, System.Variants,
+  FMX.Types, FMX.Controls, FMX.Forms, FMX.Graphics, FMX.Dialogs,
+  FMX.Controls.Presentation, FMX.StdCtrls, FMX.Edit;
+
+type
+  TForm1 = class(TForm)
+    btn1: TButton;
+    btn2: TButton;
+    btn3: TButton;
+    btn4: TButton;
+    btn5: TButton;
+    btn6: TButton;
+    btn7: TButton;
+    btn8: TButton;
+    btn9: TButton;
+    btnresultado: TButton;
+    btn0: TButton;
+    btnvirgula: TButton;
+    btnadicao: TButton;
+    btnsubtracao: TButton;
+    btnmultiplicacao: TButton;
+    btndivisao: TButton;
+    CC: TButton;
+    Button17: TButton;
+    Button18: TButton;
+    btnporcen: TButton;
+    Button20: TButton;
+    Button21: TButton;
+    Button22: TButton;
+    Label1: TLabel;
+    edtNumeros: TEdit;
+    Label3: TLabel;
+    Edit2: TEdit;
+    Edit3: TEdit;
+    procedure Button22Click(Sender: TObject);
+    procedure Button21Click(Sender: TObject);
+    procedure Button20Click(Sender: TObject);
+    procedure btn0Click(Sender: TObject);
+    procedure btn9Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+    NParte1, NParte2, Resultado : Real;
+    Operacao : Char;
+
+  end;
+
+var
+  Form1: TForm1;
+
+implementation
+
+{$R *.fmx}
+
+uses Unit3, Unit2;
+
+procedure TForm1.btn0Click(Sender: TObject);
+begin
+      edtNumeros.Text := btn0.text;
+end;
+
+procedure TForm1.btn9Click(Sender: TObject);
+begin
+edtNumeros.Text := btn9.text;
+end;
+
+procedure TForm1.Button20Click(Sender: TObject);
+begin
+     Application.Terminate;
+end;
+
+procedure TForm1.Button21Click(Sender: TObject);
+begin
+  Form3.ShowModal;
+end;
+
+procedure TForm1.Button22Click(Sender: TObject);
+begin
+  Form2.ShowModal;
+end;
+
+end.

@@ -1,0 +1,44 @@
+object FSplash: TFSplash
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 480
+  ClientWidth = 640
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object txt_Contagem: TLabel
+    Position.X = 272.000000000000000000
+    Position.Y = 80.000000000000000000
+    Size.Width = 193.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Aguarde, carregando ... 100 %'
+    TabOrder = 1
+  end
+  object txt_Titulo: TLabel
+    Position.X = 272.000000000000000000
+    Position.Y = 112.000000000000000000
+    Text = 'Empresa'
+    TabOrder = 2
+  end
+  object Progresso: TProgressBar
+    Orientation = Horizontal
+    Position.X = 284.000000000000000000
+    Position.Y = 360.000000000000000000
+  end
+  object Logo: TImageViewer
+    Position.X = 272.000000000000000000
+    Position.Y = 137.000000000000000000
+    TabOrder = 4
+    Viewport.Width = 46.000000000000000000
+    Viewport.Height = 46.000000000000000000
+  end
+  object Tempo: TTimer
+    OnTimer = TempoTimer
+    Left = 524
+    Top = 336
+  end
+end

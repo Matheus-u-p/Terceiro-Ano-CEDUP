@@ -1,0 +1,66 @@
+object FLogin: TFLogin
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 480
+  ClientWidth = 640
+  Position = ScreenCenter
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object lbTitulo: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 192.000000000000000000
+    Position.Y = 111.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 16.000000000000000000
+    TextSettings.Font.StyleExt = {00090000000000000004000000}
+    Text = 'Informa'#231#245'es de acesso'
+    TabOrder = 0
+  end
+  object lbUsuario: TLabel
+    Position.X = 192.000000000000000000
+    Position.Y = 136.000000000000000000
+    Text = 'Seu Login:'
+    TabOrder = 1
+  end
+  object lbSenha: TLabel
+    Position.X = 192.000000000000000000
+    Position.Y = 192.000000000000000000
+    Text = 'Sua Senha:'
+    TabOrder = 2
+  end
+  object edtUsuario: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 4
+    Position.X = 192.000000000000000000
+    Position.Y = 161.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtSenha: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 3
+    Position.X = 192.000000000000000000
+    Position.Y = 217.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object btnEntrar: TButton
+    Position.X = 192.000000000000000000
+    Position.Y = 256.000000000000000000
+    TabOrder = 5
+    Text = 'Entrar'
+    OnClick = btnEntrarClick
+  end
+  object qAux: TUniQuery
+    Connection = Modulo.conexao
+    Left = 456
+    Top = 128
+  end
+end

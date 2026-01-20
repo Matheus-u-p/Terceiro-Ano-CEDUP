@@ -1,0 +1,469 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Z'
+  ClientHeight = 750
+  ClientWidth = 835
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object TabControl1: TTabControl
+    Position.X = 17.000000000000000000
+    Position.Y = 32.000000000000000000
+    Size.Width = 753.000000000000000000
+    Size.Height = 585.000000000000000000
+    Size.PlatformDefault = False
+    TabIndex = 0
+    TabOrder = 4
+    TabPosition = PlatformDefault
+    Sizes = (
+      753s
+      559s
+      753s
+      559s
+      753s
+      559s
+      753s
+      559s
+      753s
+      559s
+      753s
+      559s)
+    object TabItem1: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = True
+      Size.Width = 71.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Principais'
+      object Label1: TLabel
+        Position.X = 16.000000000000000000
+        Position.Y = 22.000000000000000000
+        Text = 'Empresa:'
+        TabOrder = 7
+      end
+      object Label2: TLabel
+        Position.X = 320.000000000000000000
+        Position.Y = 22.000000000000000000
+        Text = 'Terminal de caixa'
+        TabOrder = 0
+      end
+      object ComboEdit2: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 8
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 'CAIXA 001'
+        Position.X = 320.000000000000000000
+        Position.Y = 38.000000000000000000
+        Size.Width = 169.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object Label3: TLabel
+        Position.X = 16.000000000000000000
+        Position.Y = 68.000000000000000000
+        Text = 'Impressora fiscal'
+        TabOrder = 6
+      end
+      object ComboEdit1: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 14
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 'ALBERTEDE.COM'
+        Position.X = 16.000000000000000000
+        Position.Y = 38.000000000000000000
+        Size.Width = 296.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object ComboEdit3: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 9
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 
+          '38 | 19 | 01 | IF  |                SWEDA        |         IF ST' +
+          '200          |   01.00.01       |1|1|SIM|SIM'
+        Position.X = 16.000000000000000000
+        Position.Y = 86.000000000000000000
+        Size.Width = 577.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object TLabel
+        Position.X = 16.000000000000000000
+        Position.Y = 116.000000000000000000
+        Text = 'Mensagem do cupom'
+        TabOrder = 5
+      end
+      object Edit1: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 15
+        Text = 'OBRIGADO, VOLTE SEMPRE.'
+        Position.X = 16.000000000000000000
+        Position.Y = 134.000000000000000000
+        Size.Width = 577.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object TLabel
+        Position.X = 91.000000000000000000
+        Position.Y = 164.000000000000000000
+        Text = 'Bits por Segundo:'
+        TabOrder = 4
+        object TLabel
+          Position.X = 104.000000000000000000
+          Text = 'porta Pin-Pad'
+          TabOrder = 1
+        end
+      end
+      object Edit3: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 13
+        Text = '115200'
+        Position.X = 91.000000000000000000
+        Position.Y = 187.000000000000000000
+        Size.Width = 94.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object Edit4: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 12
+        Position.X = 193.000000000000000000
+        Position.Y = 187.000000000000000000
+        Size.Width = 94.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+        object Edit5: TEdit
+          Touch.InteractiveGestures = [LongTap, DoubleTap]
+          TabOrder = 7
+          Position.X = 102.000000000000000000
+          Position.Y = 2.000000000000000000
+          Size.Width = 94.000000000000000000
+          Size.Height = 22.000000000000000000
+          Size.PlatformDefault = False
+        end
+      end
+      object Edit6: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 11
+        Text = '100'
+        Position.X = 397.000000000000000000
+        Position.Y = 187.000000000000000000
+        Size.Width = 94.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object Edit7: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 10
+        Text = '0'
+        Position.X = 499.000000000000000000
+        Position.Y = 187.000000000000000000
+        Size.Width = 94.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object TLabel
+        Position.X = 295.000000000000000000
+        Position.Y = 162.000000000000000000
+        Text = 'porta Balan'#231'a'
+        TabOrder = 3
+      end
+      object TLabel
+        Position.X = 397.000000000000000000
+        Position.Y = 164.000000000000000000
+        Text = 'TimeOut ECF'
+        TabOrder = 2
+      end
+      object TLabel
+        Position.X = 499.000000000000000000
+        Position.Y = 162.000000000000000000
+        Text = 'intervalo ECF'
+        TabOrder = 1
+      end
+    end
+    object TabItem2: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 139.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Posi'#231#227'o/Componentes'
+    end
+    object TabItem3: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 124.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Formas/Pagamento'
+    end
+    object TabItem4: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 61.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Balan'#231'a'
+    end
+    object TabItem5: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 65.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Diversos'
+    end
+    object TabItem6: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 86.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Arquivos INI'
+    end
+  end
+  object Button1: TButton
+    Position.X = 20.000000000000000000
+    Position.Y = 625.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 20
+    Text = 'Reconectar ECF'
+  end
+  object Button2: TButton
+    Position.X = 212.000000000000000000
+    Position.Y = 625.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 18
+    Text = 'Desconectar ECF'
+  end
+  object Button3: TButton
+    Position.X = 368.000000000000000000
+    Position.Y = 625.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 8
+    Text = 'Config. Conex'#245'es'
+  end
+  object Button4: TButton
+    Position.X = 516.000000000000000000
+    Position.Y = 625.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 6
+    Text = 'Salvar (F12)'
+  end
+  object Button5: TButton
+    Position.X = 658.000000000000000000
+    Position.Y = 625.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 5
+    Text = 'Sair'
+  end
+  object TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 222.000000000000000000
+    Text = 'Porta ECF'
+    TabOrder = 3
+  end
+  object Edit2: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 19
+    Text = 'COM4'
+    Position.X = 33.000000000000000000
+    Position.Y = 245.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object ComboEdit4: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 24
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Position.X = 33.000000000000000000
+    Position.Y = 302.000000000000000000
+    Size.Width = 577.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label4: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 277.000000000000000000
+    Text = 'titulo da tela do caixa'
+    TabOrder = 17
+  end
+  object ComboEdit5: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 23
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Position.X = 33.000000000000000000
+    Position.Y = 358.000000000000000000
+    Size.Width = 577.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label5: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 333.000000000000000000
+    TabOrder = 15
+  end
+  object Label6: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 333.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'caminho das imagens dos produtos'
+    TabOrder = 16
+  end
+  object ComboEdit6: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 22
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Position.X = 33.000000000000000000
+    Position.Y = 422.000000000000000000
+    Size.Width = 577.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label7: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 397.000000000000000000
+    TabOrder = 11
+  end
+  object Label8: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 397.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'caminho das imagens de marketing'
+    TabOrder = 14
+  end
+  object ComboEdit7: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 21
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Position.X = 33.000000000000000000
+    Position.Y = 478.000000000000000000
+    Size.Width = 577.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label9: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 453.000000000000000000
+    TabOrder = 9
+  end
+  object Label10: TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 453.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'caminho das imagens de layout'
+    TabOrder = 10
+  end
+  object ComboEdit8: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 13
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Text = '5102'
+    Position.X = 33.000000000000000000
+    Position.Y = 542.000000000000000000
+    Size.Width = 82.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object ComboEdit9: TComboEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 12
+    ItemHeight = 19.000000000000000000
+    ItemIndex = -1
+    Text = '5102'
+    Position.X = 143.000000000000000000
+    Position.Y = 542.000000000000000000
+    Size.Width = 82.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object TLabel
+    Position.X = 33.000000000000000000
+    Position.Y = 517.000000000000000000
+    Size.Width = 82.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CFOP ECF'
+    TabOrder = 2
+  end
+  object TLabel
+    Position.X = 143.000000000000000000
+    Position.Y = 517.000000000000000000
+    Size.Width = 82.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CFOP NF2'
+    TabOrder = 1
+  end
+  object TLabel
+    Position.X = 248.000000000000000000
+    Position.Y = 517.000000000000000000
+    Size.Width = 82.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'IP do servidor'
+    TabOrder = 0
+  end
+  object Edit8: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 7
+    Text = '127.0.0.1'
+    Position.X = 248.000000000000000000
+    Position.Y = 542.000000000000000000
+    Size.Width = 94.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+end

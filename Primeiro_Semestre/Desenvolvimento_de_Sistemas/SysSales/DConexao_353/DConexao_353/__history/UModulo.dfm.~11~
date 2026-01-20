@@ -1,0 +1,122 @@
+object Modulo: TModulo
+  Height = 630
+  Width = 1189
+  object conexao: TUniConnection
+    ProviderName = 'MySQL'
+    Port = 3306
+    Database = 'bdsyssales353'
+    Username = 'root'
+    Server = 'localhost'
+    Left = 20
+    Top = 16
+  end
+  object provider: TMySQLUniProvider
+    Left = 73
+    Top = 16
+  end
+  object transaction: TUniTransaction
+    DefaultConnection = conexao
+    Left = 131
+    Top = 16
+  end
+  object SQLOff: TUniSQL
+    Connection = conexao
+    Left = 187
+    Top = 16
+  end
+  object Processos: TUniStoredProc
+    Connection = conexao
+    Left = 240
+    Top = 16
+  end
+  object uqCategoria: TUniQuery
+    Connection = conexao
+    Left = 120
+    Top = 184
+  end
+  object udsCategoria: TUniDataSource
+    Left = 120
+    Top = 256
+  end
+  object uqCliente: TUniQuery
+    Connection = conexao
+    Left = 200
+    Top = 184
+  end
+  object udsCliente: TUniDataSource
+    Left = 200
+    Top = 256
+  end
+  object uqDependente: TUniQuery
+    Connection = conexao
+    Left = 272
+    Top = 184
+  end
+  object udaDependente: TUniDataSource
+    Left = 272
+    Top = 256
+  end
+  object uqFone_Cliente: TUniQuery
+    Connection = conexao
+    Left = 360
+    Top = 184
+  end
+  object udsFone_Cliente: TUniDataSource
+    Left = 360
+    Top = 256
+  end
+  object uqFormaPag: TUniQuery
+    Connection = conexao
+    Left = 464
+    Top = 192
+  end
+  object udsFormaPag: TUniDataSource
+    Left = 464
+    Top = 264
+  end
+  object uqFuncionario: TUniQuery
+    Connection = conexao
+    Left = 96
+    Top = 344
+  end
+  object udsFuncionario: TUniDataSource
+    Left = 88
+    Top = 416
+  end
+  object uqItens: TUniQuery
+    Connection = conexao
+    Left = 184
+    Top = 352
+  end
+  object udsItens: TUniDataSource
+    Left = 184
+    Top = 424
+  end
+  object uqProduto: TUniQuery
+    Connection = conexao
+    Left = 280
+    Top = 360
+  end
+  object udsProduto: TUniDataSource
+    Left = 280
+    Top = 432
+  end
+  object uqUsuarios: TUniQuery
+    Connection = conexao
+    Left = 376
+    Top = 376
+  end
+  object udsUsuarios: TUniDataSource
+    Left = 376
+    Top = 448
+  end
+  object uqVenda: TUniQuery
+    Connection = conexao
+    Left = 456
+    Top = 360
+  end
+  object UniDataSource10: TUniDataSource
+    Left = 456
+    Top = 432
+  end
+end

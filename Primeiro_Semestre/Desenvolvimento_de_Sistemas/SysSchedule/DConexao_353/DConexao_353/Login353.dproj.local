@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/05/02 09:51:15.000.449,=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/05/15 00:37:52.000.968,=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/05/15 00:41:35.000.399,=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/05/15 00:49:23.000.906,D:\DConexao_353\UConexao.pas=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/05/15 00:49:23.000.906,D:\DConexao_353\UConexao.dfm=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit3.dfm</Transaction>
+    <Transaction>2025/05/15 00:49:42.000.738,D:\DConexao_353\UPrincipal.fmx=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit2.fmx</Transaction>
+    <Transaction>2025/05/15 00:49:42.000.738,D:\DConexao_353\UPrincipal.pas=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/05/15 00:51:38.000.631,D:\DConexao_353\DConexao.dproj=C:\Users\alunos.LAB42-10\Documents\Embarcadero\Studio\Projects\Project2.dproj</Transaction>
+    <Transaction>2025/05/15 01:00:50.000.651,D:\DConexao_353\UModulo.dfm=D:\DConexao_353\UConexao.dfm</Transaction>
+    <Transaction>2025/05/15 01:00:50.000.651,D:\DConexao_353\UModulo.pas=D:\DConexao_353\UConexao.pas</Transaction>
+    <Transaction>2025/06/04 16:56:44.000.016,=D:\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/06/04 16:57:47.000.004,D:\DConexao_353\DConexao_353\ULogin.fmx=D:\DConexao_353\DConexao_353\Unit1.fmx</Transaction>
+    <Transaction>2025/06/04 16:57:47.000.004,D:\DConexao_353\DConexao_353\ULogin.pas=D:\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/06/05 11:25:13.000.701,D:\DConexao_353\DConexao_353\Programa.dproj=D:\DConexao_353\DConexao_353\DConexao.dproj</Transaction>
+    <Transaction>2025/06/05 11:25:31.000.869,D:\DConexao_353\DConexao_353\Login353.dproj=D:\DConexao_353\DConexao_353\Programa.dproj</Transaction>
+    <Transaction>2025/06/09 14:43:58.000.727,=D:\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/06/09 14:44:22.000.846,D:\DConexao_353\DConexao_353\Unit1.fmx=D:\DConexao_353\DConexao_353\USplash.fmx</Transaction>
+    <Transaction>2025/06/09 14:44:22.000.846,D:\DConexao_353\DConexao_353\Unit1.pas=D:\DConexao_353\DConexao_353\USplash.pas</Transaction>
+    <Transaction>2025/06/12 10:42:40.000.403,=D:\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/06/12 11:19:12.000.294,D:\DConexao_353\DConexao_353\UCadastro.fmx=D:\DConexao_353\DConexao_353\Unit1.fmx</Transaction>
+    <Transaction>2025/06/12 11:19:12.000.294,D:\DConexao_353\DConexao_353\UCadastro.pas=D:\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/06/12 11:22:03.000.582,=D:\DConexao_353\DConexao_353\Unit2.pas</Transaction>
+    <Transaction>2025/06/12 11:22:11.000.393,D:\DConexao_353\DConexao_353\Uusuarios.pas=D:\DConexao_353\DConexao_353\Unit2.pas</Transaction>
+    <Transaction>2025/06/12 11:22:11.000.393,D:\DConexao_353\DConexao_353\Uusuarios.fmx=D:\DConexao_353\DConexao_353\Unit2.fmx</Transaction>
+    <Transaction>2025/06/12 11:22:50.000.602,=D:\DConexao_353\DConexao_353\Unit3.pas</Transaction>
+    <Transaction>2025/06/12 11:22:58.000.585,D:\DConexao_353\DConexao_353\Uprodutos.pas=D:\DConexao_353\DConexao_353\Unit3.pas</Transaction>
+    <Transaction>2025/06/12 11:22:58.000.585,D:\DConexao_353\DConexao_353\Uprodutos.fmx=D:\DConexao_353\DConexao_353\Unit3.fmx</Transaction>
+    <Transaction>2025/06/12 11:23:22.000.376,=D:\DConexao_353\DConexao_353\Unit4.pas</Transaction>
+    <Transaction>2025/06/12 11:23:41.000.106,D:\DConexao_353\DConexao_353\Uclientes.fmx=D:\DConexao_353\DConexao_353\Unit4.fmx</Transaction>
+    <Transaction>2025/06/12 11:23:41.000.106,D:\DConexao_353\DConexao_353\Uclientes.pas=D:\DConexao_353\DConexao_353\Unit4.pas</Transaction>
+    <Transaction>2025/06/12 11:25:31.000.054,=D:\DConexao_353\DConexao_353\Unit5.pas</Transaction>
+    <Transaction>2025/06/12 11:25:49.000.019,D:\DConexao_353\DConexao_353\Ufornecedores.pas=D:\DConexao_353\DConexao_353\Unit5.pas</Transaction>
+    <Transaction>2025/06/12 11:25:49.000.019,D:\DConexao_353\DConexao_353\Ufornecedores.fmx=D:\DConexao_353\DConexao_353\Unit5.fmx</Transaction>
+    <Transaction>2025/06/12 11:26:16.000.418,=D:\DConexao_353\DConexao_353\Unit6.pas</Transaction>
+    <Transaction>2025/06/12 11:26:24.000.729,D:\DConexao_353\DConexao_353\Uvendas.fmx=D:\DConexao_353\DConexao_353\Unit6.fmx</Transaction>
+    <Transaction>2025/06/12 11:26:24.000.729,D:\DConexao_353\DConexao_353\Uvendas.pas=D:\DConexao_353\DConexao_353\Unit6.pas</Transaction>
+    <Transaction>2025/06/12 11:27:13.000.077,=D:\DConexao_353\DConexao_353\Unit7.pas</Transaction>
+    <Transaction>2025/06/12 11:27:21.000.450,D:\DConexao_353\DConexao_353\Ucompras.fmx=D:\DConexao_353\DConexao_353\Unit7.fmx</Transaction>
+    <Transaction>2025/06/12 11:27:21.000.450,D:\DConexao_353\DConexao_353\Ucompras.pas=D:\DConexao_353\DConexao_353\Unit7.pas</Transaction>
+    <Transaction>2025/06/12 11:27:39.000.337,=D:\DConexao_353\DConexao_353\Unit8.pas</Transaction>
+    <Transaction>2025/06/12 11:27:55.000.833,D:\DConexao_353\DConexao_353\Urelatorios.pas=D:\DConexao_353\DConexao_353\Unit8.pas</Transaction>
+    <Transaction>2025/06/12 11:27:55.000.833,D:\DConexao_353\DConexao_353\Urelatorios.fmx=D:\DConexao_353\DConexao_353\Unit8.fmx</Transaction>
+    <Transaction>2025/07/14 13:52:19.000.764,D:\SysSchedule353\DConexao_353\DConexao_353\Uvendas.pas=</Transaction>
+    <Transaction>2025/07/14 13:52:35.000.823,D:\SysSchedule353\DConexao_353\DConexao_353\Urelatorios.pas=</Transaction>
+    <Transaction>2025/07/14 13:52:40.000.228,D:\SysSchedule353\DConexao_353\DConexao_353\Uprodutos.pas=</Transaction>
+    <Transaction>2025/07/14 13:52:49.000.304,D:\SysSchedule353\DConexao_353\DConexao_353\Ufornecedores.pas=</Transaction>
+    <Transaction>2025/07/14 13:52:53.000.725,D:\SysSchedule353\DConexao_353\DConexao_353\Ucompras.pas=</Transaction>
+    <Transaction>2025/07/14 13:52:57.000.849,D:\SysSchedule353\DConexao_353\DConexao_353\Uclientes.pas=</Transaction>
+    <Transaction>2025/07/14 14:01:36.000.613,=D:\SysSchedule353\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+    <Transaction>2025/07/14 14:01:47.000.767,D:\SysSchedule353\DConexao_353\DConexao_353\UContato.fmx=D:\SysSchedule353\DConexao_353\DConexao_353\Unit1.fmx</Transaction>
+    <Transaction>2025/07/14 14:01:47.000.767,D:\SysSchedule353\DConexao_353\DConexao_353\UContato.pas=D:\SysSchedule353\DConexao_353\DConexao_353\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>

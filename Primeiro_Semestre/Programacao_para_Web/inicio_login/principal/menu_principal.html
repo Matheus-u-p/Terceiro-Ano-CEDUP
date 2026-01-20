@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+        <link rel="stylesheet" href="../style/menu.css">
+
+</head>
+
+<body>
+    <h1>Página Inicial</h1>
+    <h4>Página para controle no SOE</h4>
+
+    <div class="painel">
+        <div class="painel-card">
+            <h2>Alunos</h2>
+            <form action="../aluno/form_cadastro.html" method="post">
+                <input type="submit" value="Cadastrar um novo aluno">
+            </form>
+            <form action="../aluno/listar_aluno.php" method="post">
+                <input type="submit" value="Listar os alunos">
+            </form>
+        </div>
+
+        <div class="painel-card">
+            <h2>Ocorrências</h2>
+            <form action="../ocorrencia/form_ocorrencia.html" method="post">
+                <input type="submit" value="Cadastrar uma nova ocorrência">
+            </form>
+            <form action="../ocorrencia/listar_ocorrencia.php" method="post">
+                <input type="submit" value="Listar as ocorrências">
+            </form>
+        </div>
+
+        <div class="painel-card">
+            <h2>Usuários</h2>
+            <form action="../usuario/form_usuario.html" method="post">
+                <input type="submit" value="Cadastrar um novo usuário">
+            </form>
+            <form action="../usuario/listar_usuario.php" method="post">
+                <input type="submit" value="Listar os usuários">
+            </form>
+        </div>
+    </div>
+</body>
+
+
+</html>

@@ -1,0 +1,56 @@
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/
+
+h1 {
+    text-align: center; /*Alinha o texto ao centro*/
+    color: brown; /*Muda a cor do texto para marrom*/
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /*estilo de fonte*/
+    text-decoration: underline; /* Sublinha o texto */
+    transition: 50ms; /*Transição*/
+}
+
+h1:hover{
+    transition-delay: 20ms; /*Transição*/
+}
+
+.l1 {
+    text-align: center; /*Alinha o texto ao centro*/
+    font-size: x-large; /*Tamanho da fonte*/
+    color: rgb(0, 0, 0); /*Muda a cor do texto para preto*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; /*estilo de fonte*/
+}
+
+.l1:hover{
+    color: rgb(131, 0, 207); /*Muda a cor do texto ao passar o cursor do mouse*/
+}
+
+.l2 {
+    color: black; /*Muda a cor do texto para preto*/
+    text-decoration: none; /*Tira as decorações*/
+    font-size: x-large; /*Tamanho da fonte*/
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /*estilo de fonte*/
+}
+
+.l2:hover {
+    color: rgb(131, 0, 207); /*Muda a cor do texto ao passar o cursor do mouse*/
+}
+
+body{
+    background-color: bisque; /*Muda a cor do botao para bisque*/
+}
+
+.d1{
+    background-color: gray; /*Muda a cor do botao para cinza*/
+    border-radius: 30px; /*Curvatura da borda*/
+    height: 100px; /*Define a altura como 100px*/
+    width: 500px; /*Define a largura como 500px*/
+}
+
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/

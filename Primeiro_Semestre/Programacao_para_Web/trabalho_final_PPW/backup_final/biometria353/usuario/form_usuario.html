@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FingerPass</title>
+    <link rel="icon" type="image/png" href="../img/FingerPass.png">
+    <link rel="stylesheet" href="../style/form_cadastro.css">
+
+</head>
+<body>
+
+<div class="form-container">
+    
+    <h1>Cadastrar Usuario</h1>
+
+    <form action="../usuario/cadastro_usuario.php" method="post">
+
+        <input type="text" name="email" placeholder="Digite seu email:" required><br>
+        <input type="password" name="senha" placeholder="Digite sua senha:" required><br>
+
+        <fieldset>
+            <legend>Tipo:</legend>
+            <label> <input type="radio" name="tipo" value="A" required> Administrador </label> 
+            <label> <input type="radio" name="tipo" value="P" required> Professor </label> 
+        </fieldset>
+
+    <input type="submit" value="ENVIAR">
+</form>
+
+<!-- Botão Voltar -->
+<input type="submit" value="VOLTAR" onclick="window.location.href='../inicio/tela_inicial_admin.html';" class="btn-voltar">
+
+</div>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+object Form2: TForm2
+  Left = 0
+  Top = 0
+  Caption = 'Form2'
+  ClientHeight = 570
+  ClientWidth = 732
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Button20: TButton
+    StyledSettings = [FontColor]
+    Position.X = 249.000000000000000000
+    Position.Y = 430.000000000000000000
+    Size.Width = 157.000000000000000000
+    Size.Height = 50.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 16
+    Text = 'VOLTAR'
+    TextSettings.Font.Family = 'Impact'
+    TextSettings.Font.Size = 18.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000002000000}
+    OnClick = Button20Click
+  end
+end

@@ -1,0 +1,242 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 593
+  ClientWidth = 757
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 88.000000000000000000
+    Position.Y = 55.000000000000000000
+    Size.Width = 636.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 28.000000000000000000
+    TextSettings.Font.StyleExt = {00090000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = 'Trabalhando com objetos TStrings'
+    TabOrder = 0
+  end
+  object cbLista: TComboBox
+    Position.X = 88.000000000000000000
+    Position.Y = 104.000000000000000000
+    Size.Width = 198.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object ListBoxItem7: TListBoxItem
+      TabOrder = 0
+      Text = 'Farinha de Trigo'
+    end
+    object ListBoxItem8: TListBoxItem
+      TabOrder = 1
+      Text = 'Farinha de Mandioca'
+    end
+    object ListBoxItem9: TListBoxItem
+      TabOrder = 2
+      Text = 'Caf'#233
+    end
+    object ListBoxItem10: TListBoxItem
+      TabOrder = 3
+      Text = 'Arroz'
+    end
+    object ListBoxItem11: TListBoxItem
+      TabOrder = 4
+      Text = 'Feij'#227'o'
+    end
+    object ListBoxItem12: TListBoxItem
+      TabOrder = 5
+      Text = 'Batata'
+    end
+  end
+  object lbLista: TListBox
+    Position.X = 88.000000000000000000
+    Position.Y = 164.000000000000000000
+    Size.Width = 200.000000000000000000
+    Size.Height = 167.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    DisableFocusEffect = True
+    Items.Strings = (
+      'Arroz'
+      'Feij'#227'o'
+      'Batata'
+      'Farinha de Trigo'
+      'Farinha de Mandioca'
+      'Caf'#233)
+    DefaultItemStyles.ItemStyle = ''
+    DefaultItemStyles.GroupHeaderStyle = ''
+    DefaultItemStyles.GroupFooterStyle = ''
+    Viewport.Width = 196.000000000000000000
+    Viewport.Height = 163.000000000000000000
+  end
+  object btnItens: TButton
+    Position.X = 296.000000000000000000
+    Position.Y = 104.000000000000000000
+    Size.Width = 232.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    Text = 'Qual elemento selecionado no "Items"'
+  end
+  object edtTexto1: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 5
+    Position.X = 296.000000000000000000
+    Position.Y = 165.000000000000000000
+    Size.Width = 340.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtTexto2: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 4
+    Position.X = 296.000000000000000000
+    Position.Y = 213.000000000000000000
+    Size.Width = 232.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label2: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 296.000000000000000000
+    Position.Y = 196.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'Texto:'
+    TabOrder = 8
+  end
+  object Label3: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 296.000000000000000000
+    Position.Y = 148.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'Acrescentar:'
+    TabOrder = 6
+  end
+  object edtPIns: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 9
+    Text = '0'
+    Position.X = 536.000000000000000000
+    Position.Y = 213.000000000000000000
+  end
+  object Label4: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 536.000000000000000000
+    Position.Y = 196.000000000000000000
+    Size.Width = 100.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'Posi'#231#227'o'
+    TabOrder = 7
+  end
+  object btnAdd: TButton
+    Position.X = 644.000000000000000000
+    Position.Y = 164.000000000000000000
+    TabOrder = 11
+    Text = 'Add'
+  end
+  object btnInserir: TButton
+    Position.X = 644.000000000000000000
+    Position.Y = 213.000000000000000000
+    TabOrder = 10
+    Text = 'Inserir'
+  end
+  object btnDelete: TButton
+    Position.X = 296.000000000000000000
+    Position.Y = 256.000000000000000000
+    TabOrder = 13
+    Text = 'Delete'
+  end
+  object btnApagarTodos: TButton
+    Position.X = 400.000000000000000000
+    Position.Y = 256.000000000000000000
+    TabOrder = 12
+    Text = 'Apagar Todos'
+    OnClick = btnApagarTodosClick
+  end
+  object btnAbrir: TButton
+    Position.X = 296.000000000000000000
+    Position.Y = 294.000000000000000000
+    TabOrder = 15
+    Text = 'Abrir Lista'
+    OnClick = btnAbrirClick
+  end
+  object btnSalvar: TButton
+    Position.X = 644.000000000000000000
+    Position.Y = 294.000000000000000000
+    TabOrder = 14
+    Text = 'Salvar Lista'
+    OnClick = btnSalvarClick
+  end
+  object Memo1: TMemo
+    Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+    DataDetectorTypes = []
+    Lines.Strings = (
+      
+        'A hist'#243'ria do Brasil '#233' marcada por diversos per'#237'odos, desde a oc' +
+        'upa'#231#227'o humana at'#233' a atualidade. '
+      'Ocupa'#231#227'o humana'
+      
+        'A ocupa'#231#227'o humana do Brasil come'#231'ou h'#225' cerca de 12 a 20 mil anos' +
+        '. '
+      
+        'Estima-se que, quando os portugueses chegaram, viviam no Brasil ' +
+        'cerca de sete milh'#245'es de ind'#237'genas. '
+      'Descobrimento europeu'
+      'Em 1500, Pedro '#193'lvares Cabral desembarcou no Brasil. '
+      
+        'O primeiro nome dado ao Brasil foi Ilha de Vera Cruz, depois Ter' +
+        'ra de Santa Cruz. '
+      'Coloniza'#231#227'o '
+      'No s'#233'culo XVI, os portugueses come'#231'aram a colonizar o Brasil.'
+      
+        'Os portugueses trouxeram africanos para serem escravos nos engen' +
+        'hos que constru'#237'ram.'
+      'Imp'#233'rio portugu'#234's '
+      
+        'O Brasil foi o '#250'nico pa'#237's na Am'#233'rica a ter a presen'#231'a do rei por' +
+        'tugu'#234's.'
+      'Rep'#250'blica '
+      'A Rep'#250'blica foi proclamada em 1889.'
+      'O Brasil teve per'#237'odos democr'#225'ticos e ditatoriais.'
+      'Rep'#250'blica Populista '
+      'A Rep'#250'blica Populista ocorreu entre 1945 e 1964.'
+      
+        'Foi um per'#237'odo democr'#225'tico, onde os presidentes foram eleitos di' +
+        'retamente pelo povo.'
+      'Constitui'#231#227'o de 1988 '
+      'A atual constitui'#231#227'o do Brasil foi promulgada em 1988.'
+      'Define o Brasil como uma rep'#250'blica federativa presidencialista.')
+    TextSettings.WordWrap = True
+    Position.X = 88.000000000000000000
+    Position.Y = 360.000000000000000000
+    Size.Width = 636.000000000000000000
+    Size.Height = 193.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 18
+    Viewport.Width = 616.000000000000000000
+    Viewport.Height = 189.000000000000000000
+  end
+  object odCarregar: TOpenDialog
+    DefaultExt = 'Txt'
+    FileName = 'Lista'
+    Filter = 'Arquivos de Texto(*.txt)|*.Txt|Todos os arquivos(*.*)|*.*'
+    InitialDir = 'D:\353_GURIZAO5'
+    Left = 480
+    Top = 288
+  end
+  object sdSalvar: TSaveDialog
+    DefaultExt = 'Txt'
+    FileName = 'Lista'
+    Filter = 'Arquivos de Texto(*.txt)|*.Txt|Todos os arquivos(*.*)|*.*'
+    InitialDir = 'D:\353_GURIZAO5'
+    Left = 552
+    Top = 288
+  end
+end

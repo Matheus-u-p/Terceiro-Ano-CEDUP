@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOE</title>
+    <link rel="stylesheet" href="../style/form_cadastro.css">
+
+</head>
+
+<body>
+
+<div>
+    
+    <h1>ALUNOS</h1>
+
+    <form action="../aluno/cadastro_aluno.php" method="post">
+    
+        <input type="text" name="nome" placeholder="Digite seu Nome:"><br>
+        <input type="text" name="cpf" placeholder="Digite seu CPF:"><br>
+        <input type="date" name="data_nasc" placeholder="Digite sua Data de Nascimento:"><br>
+        <input type="text" name="email" placeholder="Digite seu Email:"><br>
+        <input type="text" name="telefone" placeholder="Digite seu Telefone:"><br>
+        <input type="text" name="endereco" placeholder="Digite seu Endereco:"><br>
+        <input type="text" name="complemento" placeholder="Digite o complemento:"><br>
+
+        <fieldset>
+            <legend>Sexo:</legend>
+            <label><input type="radio" name="sexo" value="M" required> Masculino</label> 
+            <label><input type="radio" name="sexo" value="F" required> Feminino</label> 
+        </fieldset><br>
+
+        <fieldset>
+            <legend>Pessoa com Deficiência (PCD):</legend>
+            <label><input type="radio" name="pcd" value="S" required> Sim</label> 
+            <label><input type="radio" name="pcd" value="N" required> Não</label>
+        </fieldset>
+
+        <input type="submit" value="ENVIAR">
+  
+    </form>
+
+</div>
+<form action="../principal/menu_principal.html" method="post" class="botao_voltar">
+    <input type="submit" value="VOLTAR PARA O MENU">
+  </form>
+
+</body>
+</html>

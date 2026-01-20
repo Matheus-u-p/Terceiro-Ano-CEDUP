@@ -1,0 +1,18 @@
+program DConexao;
+
+uses
+  System.StartUpCopy,
+  FMX.Forms,
+  UPrincipal in 'UPrincipal.pas' {FPrincipal},
+  UModulo in 'UModulo.pas' {Modulo: TDataModule},
+  ULogin in 'ULogin.pas' {FLogin};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.CreateForm(TFPrincipal, FPrincipal);
+  Application.CreateForm(TModulo, Modulo);
+  Application.CreateForm(TFLogin, FLogin);
+  Application.Run;
+end.

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FingerPass</title>
+    <link rel="icon" type="image/png" href="../img/FingerPass.png">
+        <link rel="stylesheet" href="../style/menu.css">
+
+</head>
+
+<body>
+    <h1>FingerPass(Professor)</h1>
+    <h4>Página para controle por Biometria</h4>
+
+    <div class="painel">
+
+        <div class="painel-card">
+            <h2>Horario das Turmas</h2>
+            <form action="../turma_hora/listar_turma_hora.php" method="post">
+                <input type="submit" value="Listar os horários das turmas">
+            </form>
+        </div>
+            
+    </div>
+<div style="text-align: center; margin-top: 30px;">
+    <form action="../login/Sair.php" method="post">
+        <input type="submit" value="Sair" class="sair-btn">
+    </form>
+</div>
+</body>
+
+
+</html>

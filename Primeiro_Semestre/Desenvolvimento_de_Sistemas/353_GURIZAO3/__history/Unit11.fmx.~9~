@@ -1,0 +1,163 @@
+object Form11: TForm11
+  Left = 0
+  Top = 0
+  Caption = 'Form11'
+  ClientHeight = 782
+  ClientWidth = 1115
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 368.000000000000000000
+    Position.Y = 106.000000000000000000
+    Size.Width = 304.000000000000000000
+    Size.Height = 33.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 24.000000000000000000
+    TextSettings.Font.StyleExt = {00060000000000000004000000}
+    Text = 'Trabalhando com Strings'
+    TabOrder = 1
+  end
+  object Label2: TLabel
+    Position.X = 248.000000000000000000
+    Position.Y = 152.000000000000000000
+    Text = 'Seu Nome Completo'
+    TabOrder = 2
+  end
+  object Label3: TLabel
+    Position.X = 248.000000000000000000
+    Position.Y = 416.000000000000000000
+    Size.Width = 505.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.HorzAlign = Center
+    Text = 'C'#211'DIGO CRIPTOGR'#193'FICO'
+    TabOrder = 3
+  end
+  object edtNCompleto: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 4
+    Text = 'BRUNO DOS SANTOS MATTOS'
+    Position.X = 368.000000000000000000
+    Position.Y = 147.000000000000000000
+    Size.Width = 385.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtCodigo: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 5
+    Text = 'JAMELINOPUTYZYW GF#D1C%B2K*Q5R'#199'S&V7X<'
+    Position.X = 248.000000000000000000
+    Position.Y = 441.000000000000000000
+    Size.Width = 505.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtCripto1: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 6
+    Position.X = 248.000000000000000000
+    Position.Y = 471.000000000000000000
+    Size.Width = 505.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtCripto2: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 7
+    Position.X = 248.000000000000000000
+    Position.Y = 501.000000000000000000
+    Size.Width = 505.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object btnCripto1: TButton
+    Position.X = 761.000000000000000000
+    Position.Y = 471.000000000000000000
+    TabOrder = 8
+    Text = 'Cripto 1'
+    TextSettings.Trimming = None
+    OnClick = btnCripto1Click
+  end
+  object btnCripto2: TButton
+    Position.X = 761.000000000000000000
+    Position.Y = 501.000000000000000000
+    TabOrder = 9
+    Text = 'Cripto 2'
+    TextSettings.Trimming = None
+    OnClick = btnCripto2Click
+  end
+  object btnExecutar: TButton
+    Position.X = 761.000000000000000000
+    Position.Y = 147.000000000000000000
+    TabOrder = 10
+    Text = 'Executar'
+    TextSettings.Trimming = None
+    OnClick = btnExecutarClick
+  end
+  object Panel: TPanel
+    Position.X = 248.000000000000000000
+    Position.Y = 177.000000000000000000
+    Size.Width = 593.000000000000000000
+    Size.Height = 224.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 11
+    object lbNome: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 67.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Seu Nome'
+      TabOrder = 0
+    end
+    object lbPreNome: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 92.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Seu Pr'#233'-Nome'
+      TabOrder = 1
+    end
+    object lbSobrenome: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 117.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Seu Sobrenome'
+      TabOrder = 2
+    end
+    object lbCaracteres: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 142.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Qtde de Caracteres'
+      TabOrder = 3
+    end
+    object lbNLista: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 167.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Nome para Lista'
+      TabOrder = 4
+    end
+    object lbNInvertido: TLabel
+      Position.X = 8.000000000000000000
+      Position.Y = 192.000000000000000000
+      Size.Width = 577.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Nome Invertido'
+      TabOrder = 5
+    end
+  end
+end

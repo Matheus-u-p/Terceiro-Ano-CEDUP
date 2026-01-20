@@ -1,0 +1,51 @@
+unit UModulo;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Data.DB, DBAccess, Uni, MemDS, UniProvider,
+  MySQLUniProvider;
+
+type
+  TModulo = class(TDataModule)
+    conexao: TUniConnection;
+    provider: TMySQLUniProvider;
+    transaction: TUniTransaction;
+    SQLOff: TUniSQL;
+    Processos: TUniStoredProc;
+    uqCategoria: TUniQuery;
+    udsCategoria: TUniDataSource;
+    uqCliente: TUniQuery;
+    udsCliente: TUniDataSource;
+    UniQuery3: TUniQuery;
+    UniDataSource3: TUniDataSource;
+    UniQuery4: TUniQuery;
+    UniDataSource4: TUniDataSource;
+    UniQuery5: TUniQuery;
+    UniDataSource5: TUniDataSource;
+    UniQuery6: TUniQuery;
+    UniDataSource6: TUniDataSource;
+    UniQuery7: TUniQuery;
+    UniDataSource7: TUniDataSource;
+    UniQuery8: TUniQuery;
+    UniDataSource8: TUniDataSource;
+    UniQuery9: TUniQuery;
+    UniDataSource9: TUniDataSource;
+    UniQuery10: TUniQuery;
+    UniDataSource10: TUniDataSource;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  Modulo: TModulo;
+
+implementation
+
+{%CLASSGROUP 'FMX.Controls.TControl'}
+
+{$R *.dfm}
+
+end.

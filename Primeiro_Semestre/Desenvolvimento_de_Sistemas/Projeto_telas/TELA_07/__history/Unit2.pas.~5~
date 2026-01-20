@@ -1,0 +1,59 @@
+unit Unit2;
+
+interface
+
+uses
+  System.SysUtils, System.Types, System.UITypes, System.Classes, FMX.Types,
+  FMX.Controls, FMX.Forms, FMX.StdCtrls, FMX.Objects, FMX.Edit, FMX.Layouts,
+  FMX.EditBox, FMX.NumberBox, FMX.Memo, FMX.DateTimeCtrls;
+
+type
+  TfrmCadastroProduto = class(TForm)
+    layoutMain: TVertScrollBox;
+    lblTitulo: TLabel;
+    lblProduto: TLabel;
+    edtCodigoProduto: TEdit;
+    lblDescricao: TLabel;
+    edtDescricao: TEdit;
+    lblNomeReduzido: TLabel;
+    edtNomeReduzido: TEdit;
+    lblUnidade: TLabel;
+    edtUnidade: TEdit;
+    lblApresentacao: TLabel;
+    edtApresentacao: TEdit;
+    lblComissao: TLabel;
+    edtComissao: TNumberBox;
+    lblCodBarras: TLabel;
+    edtCodBarras: TEdit;
+    lblValoresVarejo: TLabel;
+    edtValorCompra: TNumberBox;
+    edtCustoOp: TNumberBox;
+    edtMargLucro: TNumberBox;
+    edtValorVista: TNumberBox;
+    edtDesconto: TNumberBox;
+    lblPromocao: TLabel;
+    edtVlrPromocao: TNumberBox;
+    lblEstoque: TLabel;
+    edtEstoqueMin: TNumberBox;
+    edtEstoqueMax: TNumberBox;
+    edtUltAumento: TDateEdit;
+    edtValPromocao: TDateEdit;
+    img1: TImage;
+
+    procedure FormCreate(Sender: TObject);
+  end;
+
+var
+  frmCadastroProduto: TfrmCadastroProduto;
+
+implementation
+
+{$R *.fmx}
+
+procedure TfrmCadastroProduto.FormCreate(Sender: TObject);
+begin
+  // Os valores padrão já são definidos no .fmx
+end;
+
+end.
+

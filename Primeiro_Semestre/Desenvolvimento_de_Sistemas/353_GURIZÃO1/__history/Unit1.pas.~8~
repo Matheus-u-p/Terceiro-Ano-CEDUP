@@ -1,0 +1,136 @@
+unit Unit1;
+
+interface
+
+uses
+  System.SysUtils, System.Types, System.UITypes, System.Classes, System.Variants,
+  FMX.Types, FMX.Controls, FMX.Forms, FMX.Graphics, FMX.Dialogs,
+  FMX.Controls.Presentation, FMX.StdCtrls, FMX.Edit;
+
+type
+  TForm1 = class(TForm)
+    btn1: TButton;
+    btn2: TButton;
+    btn3: TButton;
+    btn4: TButton;
+    btn5: TButton;
+    btn6: TButton;
+    btn7: TButton;
+    btn8: TButton;
+    btn9: TButton;
+    btnresultado: TButton;
+    btn0: TButton;
+    btnvirgula: TButton;
+    btnadicao: TButton;
+    btnsubtracao: TButton;
+    btnmultiplicacao: TButton;
+    btndivisao: TButton;
+    CC: TButton;
+    Button17: TButton;
+    Button18: TButton;
+    btnporcen: TButton;
+    Button20: TButton;
+    Button21: TButton;
+    Button22: TButton;
+    Label1: TLabel;
+    edtNumeros: TEdit;
+    Label3: TLabel;
+    Edit2: TEdit;
+    Edit3: TEdit;
+    procedure Button22Click(Sender: TObject);
+    procedure Button21Click(Sender: TObject);
+    procedure Button20Click(Sender: TObject);
+    procedure btn0Click(Sender: TObject);
+    procedure btn9Click(Sender: TObject);
+    procedure btn7Click(Sender: TObject);
+    procedure btn1Click(Sender: TObject);
+    procedure btn2Click(Sender: TObject);
+    procedure btn3Click(Sender: TObject);
+    procedure btn4Click(Sender: TObject);
+    procedure btn5Click(Sender: TObject);
+    procedure btn6Click(Sender: TObject);
+    procedure btn8Click(Sender: TObject);
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+    NParte1, NParte2, Resultado : Real;
+    Operacao : Char;
+
+  end;
+
+var
+  Form1: TForm1;
+
+implementation
+
+{$R *.fmx}
+
+uses Unit3, Unit2;
+
+procedure TForm1.btn0Click(Sender: TObject);
+begin
+      edtNumeros.Text := btn0.text;
+end;
+
+procedure TForm1.btn1Click(Sender: TObject);
+begin
+edtNumeros.Text := btn1.text;
+end;
+
+procedure TForm1.btn2Click(Sender: TObject);
+begin
+edtNumeros.Text := btn2.text;
+end;
+
+procedure TForm1.btn3Click(Sender: TObject);
+begin
+edtNumeros.Text := btn3.text;
+end;
+
+procedure TForm1.btn4Click(Sender: TObject);
+begin
+edtNumeros.Text := btn4.text;
+end;
+
+procedure TForm1.btn5Click(Sender: TObject);
+begin
+edtNumeros.Text := btn5.text;
+end;
+
+procedure TForm1.btn6Click(Sender: TObject);
+begin
+edtNumeros.Text := btn6.text;
+end;
+
+procedure TForm1.btn7Click(Sender: TObject);
+begin
+edtNumeros.Text := btn7.text;
+end;
+
+procedure TForm1.btn8Click(Sender: TObject);
+begin
+edtNumeros.Text := btn8.text;
+end;
+
+procedure TForm1.btn9Click(Sender: TObject);
+begin
+edtNumeros.Text := btn9.text;
+end;
+
+procedure TForm1.Button20Click(Sender: TObject);
+begin
+     Application.Terminate;
+end;
+
+procedure TForm1.Button21Click(Sender: TObject);
+begin
+  Form3.ShowModal;
+end;
+
+procedure TForm1.Button22Click(Sender: TObject);
+begin
+  Form2.ShowModal;
+end;
+
+end.

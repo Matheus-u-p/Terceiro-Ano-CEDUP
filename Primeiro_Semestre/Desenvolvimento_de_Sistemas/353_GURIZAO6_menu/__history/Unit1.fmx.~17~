@@ -1,0 +1,194 @@
+object oqIrPara: ToqIrPara
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 696
+  ClientWidth = 1067
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Panel1: TPanel
+    Position.X = 80.000000000000000000
+    Position.Y = 24.000000000000000000
+    Size.Width = 793.000000000000000000
+    Size.Height = 609.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object txtArquivo: TMemo
+      Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+      DataDetectorTypes = []
+      PopupMenu = pmTexto
+      Position.X = 8.000000000000000000
+      Position.Y = 8.000000000000000000
+      Size.Width = 777.000000000000000000
+      Size.Height = 593.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Viewport.Width = 773.000000000000000000
+      Viewport.Height = 589.000000000000000000
+    end
+  end
+  object mPrincipal: TMainMenu
+    Left = 808
+    Top = 56
+    object oqArquivo: TMenuItem
+      Text = 'Arquivo'
+      object oqNovo: TMenuItem
+        Locked = True
+        ShortCut = 16462
+        Text = 'Novo'
+      end
+      object oqNovaJanela: TMenuItem
+        Locked = True
+        ShortCut = 24654
+        Text = 'Nova Janela'
+      end
+      object oqAbrir: TMenuItem
+        Locked = True
+        ShortCut = 16463
+        Text = 'Abrir...'
+      end
+      object oqSalvar: TMenuItem
+        Locked = True
+        ShortCut = 16467
+        Text = 'Salvar'
+      end
+      object oqSalvarComo: TMenuItem
+        Locked = True
+        ShortCut = 24659
+        Text = 'Salvar Como...'
+      end
+      object MenuItem7: TMenuItem
+        Locked = True
+        Text = '-'
+      end
+      object oqConfigurar: TMenuItem
+        Locked = True
+        Text = 'Configurar P'#225'gina...'
+      end
+      object oqImprimir: TMenuItem
+        Locked = True
+        ShortCut = 16464
+        Text = 'Imprimir...'
+      end
+      object MenuItem1: TMenuItem
+        Locked = True
+        Text = '-'
+      end
+      object oqSair: TMenuItem
+        Locked = True
+        Text = 'Sair'
+      end
+    end
+    object oqEditar: TMenuItem
+      Text = 'Editar'
+      object oqDesfazer: TMenuItem
+        Locked = True
+        ShortCut = 16474
+        Text = 'Desfazer'
+      end
+      object MenuItem4: TMenuItem
+        Locked = True
+        Text = '-'
+      end
+      object oqRecortar: TMenuItem
+        Locked = True
+        ShortCut = 16472
+        Text = 'Recortar'
+      end
+      object oqCopiar: TMenuItem
+        Locked = True
+        ShortCut = 16451
+        Text = 'Copiar'
+      end
+      object oqColar: TMenuItem
+        Locked = True
+        ShortCut = 16470
+        Text = 'Colar'
+      end
+      object oqExcluir: TMenuItem
+        Locked = True
+        Text = 'Excluir'
+      end
+      object MenuItem10: TMenuItem
+        Locked = True
+        Text = '-'
+      end
+      object oqBing: TMenuItem
+        Locked = True
+        ShortCut = 16453
+        Text = 'Buscar com o Bing'
+      end
+      object oqLocalizar: TMenuItem
+        Locked = True
+        ShortCut = 16454
+        Text = 'Localizar'
+      end
+      object oqLocalizarProx: TMenuItem
+        Locked = True
+        ShortCut = 114
+        Text = 'Localizar Proxima'
+      end
+      object oqLocalizarAnte: TMenuItem
+        Locked = True
+        ShortCut = 8306
+        Text = 'Localizar Anterior'
+      end
+      object oqSubstituir: TMenuItem
+        Locked = True
+        ShortCut = 16456
+        Text = 'Substituir'
+      end
+      object MenuItem16: TMenuItem
+        Locked = True
+        Text = 'MenuItem16'
+      end
+      object MenuItem17: TMenuItem
+        Locked = True
+        Text = 'MenuItem17'
+      end
+      object MenuItem18: TMenuItem
+        Locked = True
+        Text = 'MenuItem18'
+      end
+      object MenuItem19: TMenuItem
+        Locked = True
+        Text = 'MenuItem19'
+      end
+    end
+    object oqFormatar: TMenuItem
+      Text = 'Formatar'
+    end
+    object oqExibir: TMenuItem
+      Text = 'Exibir'
+    end
+    object oqAjuda: TMenuItem
+      Text = 'Ajuda'
+    end
+  end
+  object pmTexto: TPopupMenu
+    Left = 808
+    Top = 112
+    object opLimpar: TMenuItem
+      Locked = True
+      Text = 'Limpar'
+      OnClick = opLimparClick
+    end
+    object MenuItem3: TMenuItem
+      Text = 'Recortar'
+    end
+    object opColar: TMenuItem
+      Enabled = False
+      Text = 'Colar'
+    end
+  end
+  object odAbrir: TOpenDialog
+    Left = 808
+    Top = 168
+  end
+  object sdSalvar: TSaveDialog
+    Left = 808
+    Top = 224
+  end
+end

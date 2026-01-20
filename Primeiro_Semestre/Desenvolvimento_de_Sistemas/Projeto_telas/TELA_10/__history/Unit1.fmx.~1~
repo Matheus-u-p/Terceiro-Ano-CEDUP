@@ -1,0 +1,246 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 480
+  ClientWidth = 640
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    StyledSettings = [Family]
+    Position.X = 184.000000000000000000
+    Position.Y = 30.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 14.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCrimson
+    Text = 'CADASTRO DO CLIENTE '
+    TabOrder = 10
+  end
+  object Label2: TLabel
+    StyledSettings = [Family]
+    Position.X = 56.000000000000000000
+    Position.Y = 80.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'C'#243'digo:'
+    TabOrder = 9
+  end
+  object Label4: TLabel
+    StyledSettings = [Family]
+    Position.X = 56.000000000000000000
+    Position.Y = 117.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Endere'#231'o:'
+    TabOrder = 6
+  end
+  object Edit3: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 26
+    Position.X = 113.000000000000000000
+    Position.Y = 82.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label3: TLabel
+    StyledSettings = [Family]
+    Position.X = 208.000000000000000000
+    Position.Y = 80.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Nome:'
+    TabOrder = 8
+  end
+  object Label7: TLabel
+    StyledSettings = [Family]
+    Position.X = 485.000000000000000000
+    Position.Y = 102.000000000000000000
+    Size.Width = 25.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'CPF:'
+    TabOrder = 7
+  end
+  object Edit1: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 24
+    Position.X = 265.000000000000000000
+    Position.Y = 82.000000000000000000
+    Size.Width = 160.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit9: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 21
+    Position.X = 543.000000000000000000
+    Position.Y = 102.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label8: TLabel
+    StyledSettings = [Family]
+    Position.X = 56.000000000000000000
+    Position.Y = 154.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Bairro:'
+    TabOrder = 5
+  end
+  object Label9: TLabel
+    StyledSettings = [Family]
+    Position.X = 56.000000000000000000
+    Position.Y = 219.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Cidade:'
+    TabOrder = 4
+  end
+  object Label10: TLabel
+    StyledSettings = [Family]
+    Position.X = 56.000000000000000000
+    Position.Y = 179.000000000000000000
+    Size.Width = 57.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'CEP:'
+    TabOrder = 3
+  end
+  object Edit4: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 16
+    Position.X = 114.000000000000000000
+    Position.Y = 121.000000000000000000
+    Size.Width = 311.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit5: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 14
+    Position.X = 114.000000000000000000
+    Position.Y = 156.000000000000000000
+    Size.Width = 311.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit6: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 13
+    Position.X = 113.000000000000000000
+    Position.Y = 219.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit7: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 12
+    Position.X = 113.000000000000000000
+    Position.Y = 179.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label13: TLabel
+    StyledSettings = [Family, Size]
+    Position.X = 256.000000000000000000
+    Position.Y = 191.000000000000000000
+    Size.Width = 56.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Telefone:'
+    TabOrder = 1
+  end
+  object Edit12: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 15
+    Position.X = 336.000000000000000000
+    Position.Y = 191.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 15.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Button1: TButton
+    Position.X = 168.000000000000000000
+    Position.Y = 360.000000000000000000
+    TabOrder = 25
+    Text = 'Alterar'
+  end
+  object Button2: TButton
+    Position.X = 56.000000000000000000
+    Position.Y = 360.000000000000000000
+    TabOrder = 23
+    Text = 'Novo'
+  end
+  object Button3: TButton
+    Position.X = 280.000000000000000000
+    Position.Y = 360.000000000000000000
+    TabOrder = 22
+    Text = 'Cancelar'
+  end
+  object Button4: TButton
+    Position.X = 376.000000000000000000
+    Position.Y = 360.000000000000000000
+    TabOrder = 20
+    Text = 'Salvar'
+  end
+  object Button5: TButton
+    Position.X = 488.000000000000000000
+    Position.Y = 360.000000000000000000
+    TabOrder = 19
+    Text = 'Excluir'
+  end
+  object Label5: TLabel
+    StyledSettings = [Family, Size]
+    Position.X = 256.000000000000000000
+    Position.Y = 216.000000000000000000
+    Size.Width = 56.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.FontColor = claCornflowerblue
+    Text = 'Estado'
+    TabOrder = 0
+  end
+  object ComboBox1: TComboBox
+    Position.X = 336.000000000000000000
+    Position.Y = 214.000000000000000000
+    Size.Width = 89.000000000000000000
+    Size.Height = 19.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 27
+    object ListBoxItem1: TListBoxItem
+      TabOrder = 0
+      Text = 'ListBoxItem1'
+    end
+  end
+end

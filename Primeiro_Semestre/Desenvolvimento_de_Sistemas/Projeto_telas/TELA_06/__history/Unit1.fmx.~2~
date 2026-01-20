@@ -1,0 +1,176 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 463
+  ClientWidth = 834
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 64.000000000000000000
+    Text = 'Codigo'
+    TabOrder = 15
+    object Edit1: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 4
+      Position.X = 64.000000000000000000
+      Position.Y = -5.000000000000000000
+    end
+  end
+  object Label2: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 336.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 65.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 18.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'CADASTRO DE CLIENTES'
+    TabOrder = 16
+  end
+  object Nome: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 89.000000000000000000
+    Text = 'Nome'
+    TabOrder = 14
+    object Edit2: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 4
+      Position.X = 60.000000000000000000
+    end
+  end
+  object Label3: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 114.000000000000000000
+    Text = 'Sexo'
+    TabOrder = 13
+  end
+  object Label4: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 139.000000000000000000
+    Text = 'CPF'
+    TabOrder = 12
+  end
+  object Label5: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 164.000000000000000000
+    Text = 'RG'
+    TabOrder = 11
+  end
+  object Label6: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 189.000000000000000000
+    Text = 'Endere'#231'o'
+    TabOrder = 6
+  end
+  object Label7: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 214.000000000000000000
+    Text = 'Bairro'
+    TabOrder = 5
+  end
+  object Label8: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 239.000000000000000000
+    Text = 'Cidade'
+    TabOrder = 4
+  end
+  object Label9: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 264.000000000000000000
+    Text = 'CEP'
+    TabOrder = 3
+  end
+  object Edit3: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 10
+    Position.X = 156.000000000000000000
+    Position.Y = 114.000000000000000000
+    object Edit4: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 4
+      Position.Y = 25.000000000000000000
+      object Edit5: TEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 4
+        Position.Y = 25.000000000000000000
+        object Edit6: TEdit
+          Touch.InteractiveGestures = [LongTap, DoubleTap]
+          TabOrder = 4
+          Position.Y = 25.000000000000000000
+          object Edit7: TEdit
+            Touch.InteractiveGestures = [LongTap, DoubleTap]
+            TabOrder = 4
+            Position.Y = 25.000000000000000000
+            object Edit8: TEdit
+              Touch.InteractiveGestures = [LongTap, DoubleTap]
+              TabOrder = 4
+              Position.Y = 25.000000000000000000
+            end
+          end
+        end
+      end
+    end
+  end
+  object Edit9: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 9
+    Position.X = 156.000000000000000000
+    Position.Y = 269.000000000000000000
+  end
+  object Label10: TLabel
+    Position.X = 416.000000000000000000
+    Position.Y = 59.000000000000000000
+    Text = 'Nascimento'
+    TabOrder = 2
+  end
+  object Label11: TLabel
+    Position.X = 416.000000000000000000
+    Position.Y = 84.000000000000000000
+    Text = 'Telefone'
+    TabOrder = 1
+  end
+  object Label12: TLabel
+    Position.X = 416.000000000000000000
+    Position.Y = 124.000000000000000000
+    Text = 'Email'
+    TabOrder = 0
+  end
+  object Edit10: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 8
+    Position.X = 496.000000000000000000
+    Position.Y = 59.000000000000000000
+    object Edit11: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 7
+      Position.X = -8.000000000000000000
+      Position.Y = 65.000000000000000000
+    end
+  end
+  object Edit12: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 7
+    Position.X = 480.000000000000000000
+    Position.Y = 89.000000000000000000
+  end
+  object BufferLayer3D1: TBufferLayer3D
+    Height = 4.000000000000000000
+    Resolution = 50
+    Width = 5.000000000000000000
+  end
+  object Label13: TLabel
+    Position.X = 96.000000000000000000
+    Position.Y = 328.000000000000000000
+    Text = 'UF'
+    TabOrder = 19
+    object Edit13: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 4
+      Position.X = 24.000000000000000000
+    end
+  end
+end

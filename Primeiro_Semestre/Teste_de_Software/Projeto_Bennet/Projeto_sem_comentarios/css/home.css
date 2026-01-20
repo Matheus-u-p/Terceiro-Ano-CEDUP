@@ -1,0 +1,160 @@
+body {
+  margin: 0; 
+  font-family: Arial, sans-serif;
+  background-color: #1e1e1e;
+}
+
+.barra_lateral {
+  height: 100vh;
+  width: 200px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #111111;
+  padding-top: 60px;
+  color: #f0f0f0;
+}
+
+.barra_lateral h2 {
+  padding: 15px 20px;
+}
+
+.barra_lateral a {
+  display: block;
+  color: #f0f0f0;
+  padding: 15px 20px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.barra_lateral a:hover {
+  background-color: #444444;
+}
+
+.barra_superior {
+  position: fixed;
+  top: 0;
+  left: 200px;
+  right: 0;
+  height: 90px;
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+  font-size: 20px;
+  font-weight: bold;
+  z-index: 1000;
+}
+
+.titulo_topo {
+  font-size: 24px;
+}
+
+.btn_contato {
+  color: #f0f0f0;
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: #444;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn_contato:hover {
+  background-color: #666;
+}
+
+.botoes_topo {
+  display: flex;
+  gap: 10px;
+}
+
+.conteudo {
+  background-color: #1e1e1e;
+  margin-left: 200px;
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.produto {
+  background-color: #2e2e2e;
+  text-align: center;
+  border: solid #888888 2px;
+  width: 380px;
+  height: 1000px;
+  border-radius: 15px;
+  color: #f0f0f0;
+  margin: 10px 1px;
+  padding: 20px;
+}
+
+.produto img {
+  width: 350px;
+  border: solid #888888 2px;
+  border-radius: 10px;
+}
+
+.produto p {
+  text-align: justify;
+}
+
+.contato {
+  background-color: #2e2e2e;
+  text-align: center;
+  border: solid #888888 2px;
+  width: 500px;
+  height: 200px;
+  border-radius: 15px;
+  color: #f0f0f0;
+  margin: 10px 10px;
+  padding: 20px;
+}
+
+.adicionar {
+  color: #f0f0f0;
+  text-decoration: none;
+  border: none;
+  padding: 10px 20px;
+  background-color: rgb(48, 135, 234);
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.adicionar:hover {
+  background-color: #666;
+}
+
+.avaliacao {
+  margin-bottom: 20px;
+}
+
+.valor {
+  background-color: #2e2e2e;
+  text-align: center;
+  border: solid #888888 2px;
+  width: 380px;
+  height: 1000px;
+  border-radius: 15px;
+  color: #f0f0f0;
+  margin: 20px 1px;
+  padding: 20px;
+}
+
+.comprar {
+  color: #f0f0f0;
+  border: none;
+  padding: 10px 20px;
+  background-color: rgb(48, 135, 234);
+  border-radius: 5px;
+  transition: background 0.3s;
+  width: 200px;
+  font-size: 20px;
+}
+
+.comprar:hover {
+  background-color: #666;
+}

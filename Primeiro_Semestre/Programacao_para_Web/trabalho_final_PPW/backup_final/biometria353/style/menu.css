@@ -1,0 +1,134 @@
+/* style/menu.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: #b0b0b0;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+.painel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.painel-card {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.painel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.painel-card h2 {
+    color: #ffffff;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+form {
+    margin-bottom: 15px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #333;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #444;
+}
+
+
+input[type="submit"].sair-btn {
+    width: 100px;
+    padding: 12px;
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+input[type="submit"].sair-btn:hover {
+    background-color: #3a5a8c;
+}
+
+.voltar-btn {
+    padding: 12px 24px;
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.voltar-btn:hover {
+    background-color: #3a5a8c;
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .painel {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .painel-card {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .painel-card {
+        width: 95%;
+    }
+
+    input[type="submit"].sair-btn {
+        padding: 10px;
+    }
+}
+
+

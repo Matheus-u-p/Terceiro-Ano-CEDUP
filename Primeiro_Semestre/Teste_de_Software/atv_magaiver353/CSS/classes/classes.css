@@ -1,0 +1,46 @@
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/
+
+.titulo /*Título principal*/ {
+  color: blue; /*Muda a cor do texto para azul*/
+  font-size: 24px; /*Tamanho da fonte de 24px*/
+  text-align: center; /*Alinha o texto ao centro*/
+}
+
+.p1 /*Parágrafo 1*/ {
+  color: darkgreen; /*Muda a cor do texto para verde escuro*/
+  font-size: 16px; /*Tamanho da fonte de 16px*/
+}
+
+.p2 /*Parágrafo 2*/ {
+  color: darkred; /*Muda a cor do texto para vermelho escuro*/
+  font-size: 16px; /*Tamanho da fonte de 16px*/
+  font-style: italic; /*Texto em italico*/
+}
+
+.lista /*Lista ordenada*/ {
+  margin-left: 20px; /*Margem a esquerda de 20px*/
+  color: #444; /*Muda a cor do texto para cinza escuro*/
+}
+
+.botao /*Botão*/ {
+  background-color: gray; /*Muda a cor do botao para cinza*/
+  color: white; /*Muda a cor do texto para branco*/
+  padding: 8px 16px; /*Distancia*/
+  border: none; /*Sem borda*/
+  cursor: pointer; /*Muda o cursor*/
+  margin-top: 10px; /*Margem de 10px*/
+}
+
+.botao:hover /*Hover para o botão*/ {
+  background-color: darkgray; /*Muda a cor do botão ao passar o cursor do mouse*/
+}
+
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/

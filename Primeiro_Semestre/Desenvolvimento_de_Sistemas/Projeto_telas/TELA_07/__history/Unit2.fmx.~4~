@@ -1,0 +1,385 @@
+object frmMain: TfrmMain
+  Left = 0
+  Top = 0
+  Caption = 'AQUILITE - Cadastro de Produtos'
+  ClientHeight = 720
+  ClientWidth = 1000
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object pnlTop: TPanel
+    Align = Top
+    Size.Width = 1000.000000000000000000
+    Size.Height = 60.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object lblTitulo: TLabel
+      Align = Client
+      Margins.Left = 10.000000000000000000
+      Margins.Top = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Margins.Bottom = 10.000000000000000000
+      Size.Width = 980.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'AQUILITE - Cadastro de Produtos'
+      TextSettings.Font.Size = 18.000000000000000000
+      TextSettings.Font.Style = [fsBold]
+      TextSettings.HorzAlign = Center
+      TextSettings.VertAlign = Center
+    end
+  end
+  object pnlMain: TPanel
+    Align = Client
+    Position.X = 8.000000000000000000
+    Position.Y = 8.000000000000000000
+    Size.Width = 984.000000000000000000
+    Size.Height = 652.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    object lblIdentificacao: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 16.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Identifica'#231#227'o do Produto'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object edtCodigo: TEdit
+      Position.X = 180.000000000000000000
+      Position.Y = 16.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '000005'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object lblProduto: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 56.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Produto'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object chkMascaras: TCheckBox
+      Position.X = 180.000000000000000000
+      Position.Y = 56.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Colocar mascaras'
+    end
+    object lblDadosBasicos: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 96.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Dados B'#225'sicos Descri'#231#227'o'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object edtNomeReduzido: TEdit
+      Position.X = 180.000000000000000000
+      Position.Y = 96.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = ''
+      TextPrompt = 'Nome Reduzido'
+    end
+    object lblUnidade: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Unidade'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object cboUnidade: TComboBox
+      Position.X = 180.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblApresentacao: TLabel
+      Position.X = 350.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Apresenta'#231#227'o'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object edtApresentacao: TEdit
+      Position.X = 500.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = ''
+    end
+    object lblComissao: TLabel
+      Position.X = 670.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Comiss'#227'o'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object edtComissao: TEdit
+      Position.X = 820.000000000000000000
+      Position.Y = 136.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,00'
+    end
+    object lblCodigoBarras: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 176.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'C'#243'digo de Barras'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object edtCodigoBarras: TEdit
+      Position.X = 180.000000000000000000
+      Position.Y = 176.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = ''
+    end
+    object lblValoresVarejo: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 216.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Valores de Varejo'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object lblValorCompra: TLabel
+      Position.X = 180.000000000000000000
+      Position.Y = 240.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Valor de Compra'
+    end
+    object edtValorCompra: TEdit
+      Position.X = 180.000000000000000000
+      Position.Y = 264.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblCustoOp: TLabel
+      Position.X = 350.000000000000000000
+      Position.Y = 240.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Custo Op.'
+    end
+    object edtCustoOp: TEdit
+      Position.X = 350.000000000000000000
+      Position.Y = 264.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblMargemLucro: TLabel
+      Position.X = 520.000000000000000000
+      Position.Y = 240.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Margem Lucro'
+    end
+    object edtMargemLucro: TEdit
+      Position.X = 520.000000000000000000
+      Position.Y = 264.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblValorVista: TLabel
+      Position.X = 690.000000000000000000
+      Position.Y = 240.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Valor a Vista'
+    end
+    object edtValorVista: TEdit
+      Position.X = 690.000000000000000000
+      Position.Y = 264.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblDesconto: TLabel
+      Position.X = 860.000000000000000000
+      Position.Y = 240.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Desconto'
+    end
+    object edtDesconto: TEdit
+      Position.X = 860.000000000000000000
+      Position.Y = 264.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,00'
+    end
+    object lblPromocao: TLabel
+      Position.X = 860.000000000000000000
+      Position.Y = 296.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Promo'#231#227'o'
+    end
+    object chkPromocao: TCheckBox
+      Position.X = 860.000000000000000000
+      Position.Y = 320.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblPosicaoEstoque: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 360.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Posi'#231#227'o do Estoque'
+      TextSettings.Font.Style = [fsBold]
+    end
+    object lblEstoqueMinimo: TLabel
+      Position.X = 180.000000000000000000
+      Position.Y = 384.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Estoque M'#237'nimo'
+    end
+    object edtEstoqueMinimo: TEdit
+      Position.X = 180.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblEstoqueMaximo: TLabel
+      Position.X = 350.000000000000000000
+      Position.Y = 384.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Estoque M'#225'ximo'
+    end
+    object edtEstoqueMaximo: TEdit
+      Position.X = 350.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object lblUltAumento: TLabel
+      Position.X = 520.000000000000000000
+      Position.Y = 384.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = #218'lt Aumento'
+    end
+    object edtUltAumento: TEdit
+      Position.X = 520.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '/'
+    end
+    object lblValPromocao: TLabel
+      Position.X = 690.000000000000000000
+      Position.Y = 384.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Val. Promo'#231#227'o'
+    end
+    object edtValPromocao: TEdit
+      Position.X = 690.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '/'
+    end
+    object lblVhPromocao: TLabel
+      Position.X = 860.000000000000000000
+      Position.Y = 384.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Vh Promo'#231#227'o'
+    end
+    object edtVhPromocao: TEdit
+      Position.X = 860.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = '0,000'
+    end
+    object chkImagens: TCheckBox
+      Position.X = 16.000000000000000000
+      Position.Y = 448.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Colocar imagens'
+    end
+    object btnSalvar: TButton
+      Position.X = 700.000000000000000000
+      Position.Y = 600.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Salvar'
+      OnClick = btnSalvarClick
+    end
+    object btnCancelar: TButton
+      Position.X = 840.000000000000000000
+      Position.Y = 600.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cancelar'
+      OnClick = btnCancelarClick
+    end
+  end
+  object StyleBook1: TStyleBook
+    Left = 24
+    Top = 24
+  end
+end

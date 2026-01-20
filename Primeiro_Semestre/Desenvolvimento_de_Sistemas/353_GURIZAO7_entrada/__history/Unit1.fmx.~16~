@@ -1,0 +1,383 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 751
+  ClientWidth = 820
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Label1: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 127.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Nome:'
+    TabOrder = 8
+  end
+  object Label2: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 175.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 20.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Sal'#225'rio:'
+    TabOrder = 7
+  end
+  object Label3: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 224.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Endere'#231'o:'
+    TabOrder = 6
+  end
+  object Label4: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 273.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'CEP:'
+    TabOrder = 5
+  end
+  object Label5: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 322.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'CPF:'
+    TabOrder = 4
+  end
+  object Label6: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 371.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'CNPJ:'
+    TabOrder = 3
+  end
+  object Label7: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 420.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Telefone:'
+    TabOrder = 2
+  end
+  object edtSalario: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 15
+    MaxLength = 20
+    TextSettings.HorzAlign = Trailing
+    Position.X = 120.000000000000000000
+    Position.Y = 175.000000000000000000
+    Size.Width = 209.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    OnChangeTracking = edtSalarioChangeTracking
+  end
+  object edtNome: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 9
+    Position.X = 120.000000000000000000
+    Position.Y = 127.000000000000000000
+    Size.Width = 249.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextPrompt = 'Digite seu nome aqui ...'
+    OnChangeTracking = edtNomeChangeTracking
+  end
+  object edtEndereco: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 14
+    Position.X = 120.000000000000000000
+    Position.Y = 224.000000000000000000
+    Size.Width = 249.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object edtCep: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 13
+    Position.X = 120.000000000000000000
+    Position.Y = 273.000000000000000000
+    Size.Width = 113.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    OnChangeTracking = edtCepChangeTracking
+  end
+  object edtCpf: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 12
+    Position.X = 120.000000000000000000
+    Position.Y = 322.000000000000000000
+    Size.Width = 161.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    OnChangeTracking = edtCpfChangeTracking
+  end
+  object edtCnpj: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 11
+    Position.X = 120.000000000000000000
+    Position.Y = 371.000000000000000000
+    Size.Width = 161.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    OnChangeTracking = edtCnpjChangeTracking
+  end
+  object edtTelefone: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 10
+    Position.X = 120.000000000000000000
+    Position.Y = 420.000000000000000000
+    Size.Width = 113.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    OnChangeTracking = edtTelefoneChangeTracking
+  end
+  object cbRock: TCheckBox
+    Position.X = 448.000000000000000000
+    Position.Y = 168.000000000000000000
+    TabOrder = 19
+    Text = 'Rock'
+  end
+  object cbMpb: TCheckBox
+    Position.X = 448.000000000000000000
+    Position.Y = 195.000000000000000000
+    TabOrder = 18
+    Text = 'MPB'
+  end
+  object cbGospel: TCheckBox
+    Position.X = 448.000000000000000000
+    Position.Y = 222.000000000000000000
+    TabOrder = 17
+    Text = 'Gospel'
+  end
+  object cbEcletico: TCheckBox
+    Position.X = 448.000000000000000000
+    Position.Y = 249.000000000000000000
+    TabOrder = 16
+    Text = 'Ecl'#233'tico'
+    object btnVerifica: TButton
+      Position.Y = 32.000000000000000000
+      TabOrder = 19
+      Text = 'Verifica'
+    end
+  end
+  object rbMp3: TRadioButton
+    Position.X = 448.000000000000000000
+    Position.Y = 358.000000000000000000
+    TabOrder = 20
+    Text = '.MP3'
+  end
+  object rbWav: TRadioButton
+    Position.X = 448.000000000000000000
+    Position.Y = 385.000000000000000000
+    TabOrder = 21
+    Text = '.WAV'
+  end
+  object rbAac: TRadioButton
+    Position.X = 448.000000000000000000
+    Position.Y = 412.000000000000000000
+    TabOrder = 22
+    Text = '.AAC'
+  end
+  object gbBebidas: TGroupBox
+    Position.X = 632.000000000000000000
+    Position.Y = 144.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 177.000000000000000000
+    Size.PlatformDefault = False
+    Text = '| Bebidas |'
+    TabOrder = 23
+    object rbAgua: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 32.000000000000000000
+      TabOrder = 38
+      Text = #193'gua'
+    end
+    object rbCoca: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 70.000000000000000000
+      TabOrder = 43
+      Text = 'Refri Coca-Cola'
+    end
+    object rbPepsi: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 51.000000000000000000
+      TabOrder = 20
+      Text = 'Refri Pepsi'
+    end
+    object rbCerveja: TRadioButton
+      Position.X = 25.000000000000000000
+      Position.Y = 128.000000000000000000
+      TabOrder = 42
+      Text = 'Cerveja'
+    end
+    object rbSuco: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 108.000000000000000000
+      TabOrder = 41
+      Text = 'Suco (Copo)'
+    end
+    object rbVinho: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 148.000000000000000000
+      TabOrder = 40
+      Text = 'Vinho (Jarra)'
+    end
+    object rbGuarana: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 90.000000000000000000
+      TabOrder = 39
+      Text = 'Refri Guaran'#225
+    end
+  end
+  object gbTam: TGroupBox
+    Position.X = 632.000000000000000000
+    Position.Y = 329.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 173.000000000000000000
+    Size.PlatformDefault = False
+    Text = '| Tam.Refrigerante |'
+    TabOrder = 24
+    object RadioButton7: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 32.000000000000000000
+      TabOrder = 38
+      Text = 'RadioButton7'
+    end
+    object RadioButton8: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 52.000000000000000000
+      TabOrder = 41
+      Text = 'RadioButton8'
+    end
+    object RadioButton9: TRadioButton
+      Position.X = 24.000000000000000000
+      Position.Y = 72.000000000000000000
+      TabOrder = 43
+      Text = 'RadioButton9'
+    end
+    object RadioButton1: TRadioButton
+      Position.X = 25.000000000000000000
+      Position.Y = 128.000000000000000000
+      TabOrder = 42
+      Text = 'RadioButton9'
+    end
+    object RadioButton3: TRadioButton
+      Position.X = 25.000000000000000000
+      Position.Y = 109.000000000000000000
+      TabOrder = 39
+      Text = 'RadioButton9'
+    end
+    object RadioButton2: TRadioButton
+      Position.X = 25.000000000000000000
+      Position.Y = 90.000000000000000000
+      TabOrder = 40
+      Text = 'RadioButton9'
+    end
+  end
+  object btnValida: TButton
+    Position.X = 289.000000000000000000
+    Position.Y = 322.000000000000000000
+    TabOrder = 25
+    Text = 'Valida CPF'
+  end
+  object Label8: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 448.000000000000000000
+    Position.Y = 143.000000000000000000
+    TextSettings.Font.Size = 16.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'Gosto Musical'
+    TabOrder = 28
+  end
+  object Label9: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 448.000000000000000000
+    Position.Y = 333.000000000000000000
+    TextSettings.Font.Size = 16.000000000000000000
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    Text = 'M'#237'dia '#193'udio'
+    TabOrder = 26
+  end
+  object Label10: TLabel
+    StyledSettings = [Family, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 55.000000000000000000
+    Size.Width = 793.000000000000000000
+    Size.Height = 48.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 36.000000000000000000
+    TextSettings.Font.StyleExt = {00090000000000000004000000}
+    TextSettings.HorzAlign = Center
+    Text = 'Entrada de Dados'
+    TabOrder = 27
+  end
+  object edtPAntiga: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 30
+    Position.X = 120.000000000000000000
+    Position.Y = 500.000000000000000000
+  end
+  object Label11: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 500.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Placa Antiga:'
+    TabOrder = 1
+  end
+  object Label12: TLabel
+    StyledSettings = [Family, Size, FontColor]
+    Position.X = 8.000000000000000000
+    Position.Y = 530.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.StyleExt = {00070000000000000004000000}
+    TextSettings.HorzAlign = Trailing
+    Text = 'Placa Nova:'
+    TabOrder = 0
+  end
+  object edtPNova: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 29
+    Position.X = 120.000000000000000000
+    Position.Y = 530.000000000000000000
+  end
+end

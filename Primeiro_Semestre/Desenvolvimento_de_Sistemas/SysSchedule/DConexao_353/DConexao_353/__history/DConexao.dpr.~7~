@@ -1,0 +1,55 @@
+procedure TFLogin.btnEntrarClick(Sender: TObject);
+var
+  Texto: String;
+begin
+  // Verifica se o campo "Usuário" está vazio
+  if edtUsuario.Text = '' then
+  begin
+    ShowMessage('"Usuário" inválido!');
+    edtUsuario.SetFocus;
+    Exit;
+  end;
+
+  // Verifica se o campo "Senha" está vazio
+  if edtSenha.Text = '' then
+  begin
+    ShowMessage('"Senha" inválida!');
+    edtSenha.SetFocus;
+    Exit;
+  end;
+
+  // Montagem do SQL
+  Texto :=
+    'SELECT * FROM usuarios ' +
+    'WHERE usuario = ' + QuotedStr(edtUsuario.Text) + ' ' +
+    'AND senha = ' + QuotedStr(edtSenha.Text);
+
+  qAux.Close;
+  qAux.SQL.Clear;
+  qAux.SQL.Add(Texto);
+  qAux.Open;
+
+  // Verifica se encontrou o usuário
+  if not qAux.IsEmpty then
+  begin
+    Application.CreateForm(TFPrincipal, FPrincipal);
+    FPrincipal.Show;
+    FLogin.Hide;
+  end
+  else
+  begin
+    Inc(Tentativas);
+    if Tentativas < 3 then
+    begin
+      ShowMessage(Format('Tentativa %d de 3', [Tentativas]));
+      if edtUsuario.CanFocus then
+        edtUsuario.SetFocus;
+    end
+    else
+    begin
+      ShowMessage(Format('%da tentativa de acesso', [Tentativas]) +
+                  sLineBreak + 'Restaure sua senha!');
+    end;
+  end;
+end;
+

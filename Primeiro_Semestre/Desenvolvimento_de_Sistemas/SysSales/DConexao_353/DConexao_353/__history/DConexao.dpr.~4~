@@ -1,0 +1,33 @@
+program DConexao;
+
+uses
+  System.StartUpCopy,
+  FMX.Forms,
+  UPrincipal in 'UPrincipal.pas' {FPrincipal},
+  UModulo in 'UModulo.pas' {Modulo: TDataModule},
+  ULogin in 'ULogin.pas' {FLogin};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.CreateForm(TFPrincipal, FPrincipal);
+  Application.CreateForm(TModulo, Modulo);
+  Application.CreateForm(TFLogin, FLogin);
+  Application.Run;
+end.
+
+Begin
+Application.Initialize;
+// Colocar o módulo antes de todos
+Application.CreateForm(TModulo, Modulo);
+// Tela Splash
+Application.CreateForm(TFSplash, FSplash);
+// Tela de Login
+Application.CreateForm(TFLogin, FLogin);
+{ TIRAR TODOS OS DEMAIS DAQUI E IR COLOCANDO NOS BOTÕES DE CHAMADA }
+// Tirar o formulário principal daqui
+//Application.CreateForm(TFPrincipal, FPrincipal);
+// Os demais ir comentando
+Application.Run;
+End;

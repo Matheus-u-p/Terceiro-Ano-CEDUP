@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+        <link rel="stylesheet" href="../style/menu.css">
+
+</head>
+
+<body>
+    <h1>Página Inicial(Admin)</h1>
+    <h4>Página para controle por Biometria</h4>
+
+    <div class="painel">
+
+        <div class="painel-card">
+            <h2>Usuários</h2>
+            <form action="../usuario/form_usuario.html" method="post">
+                <input type="submit" value="Cadastrar um novo usuário">
+            </form>
+            <form action="../usuario/listar_usuario.php" method="post">
+                <input type="submit" value="Listar os usuários">
+            </form>
+        </div>
+
+        <div class="painel-card">
+            <h2>Turmas</h2>
+            <form action="../turma/form_turma.html" method="post">
+                <input type="submit" value="Cadastrar uma nova turma">
+            </form>
+            <form action="../turma/listar_turma.php" method="post">
+                <input type="submit" value="Listar as turmas">
+            </form>
+        </div>
+
+        <div class="painel-card">
+            <h2>Horários</h2>
+            <form action="../horario_aula/form_horario_aula.html" method="post">
+                <input type="submit" value="Cadastrar um novo horário">
+            </form>
+            <form action="../horario_aula/listar_horario_aula.php" method="post">
+                <input type="submit" value="Listar os horários">
+            </form>
+        </div>
+    </div>
+</body>
+
+
+</html>

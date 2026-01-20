@@ -1,0 +1,675 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 600
+  ClientWidth = 724
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object Edit1: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 26
+    Position.X = 8.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 49.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit2: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 25
+    Position.X = 65.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 280.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit3: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 18
+    Position.X = 8.000000000000000000
+    Position.Y = 96.000000000000000000
+    Size.Width = 153.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit4: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 4
+    Position.X = 169.000000000000000000
+    Position.Y = 96.000000000000000000
+    Size.Width = 152.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit5: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 0
+    Position.X = 329.000000000000000000
+    Position.Y = 96.000000000000000000
+    Size.Width = 384.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label1: TLabel
+    Position.X = 8.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 49.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'C'#211'D'
+    TabOrder = 53
+  end
+  object Label2: TLabel
+    Position.X = 65.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 280.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'NOME'
+    TabOrder = 46
+  end
+  object Label3: TLabel
+    Position.X = 8.000000000000000000
+    Position.Y = 79.000000000000000000
+    Size.Width = 129.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'ONDE TRABALHA'
+    TabOrder = 45
+  end
+  object Label4: TLabel
+    Position.X = 169.000000000000000000
+    Position.Y = 78.000000000000000000
+    Size.Width = 136.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CARGO/FUN'#199#195'O'
+    TabOrder = 42
+  end
+  object Label5: TLabel
+    Position.X = 329.000000000000000000
+    Position.Y = 78.000000000000000000
+    Size.Width = 336.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'ENDERE'#199'O'
+    TabOrder = 29
+  end
+  object Edit6: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 3
+    Text = '____'
+    Position.X = 609.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 24.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit7: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 2
+    Text = '_______'
+    Position.X = 641.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 24.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit8: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 1
+    Text = '___________'
+    Position.X = 673.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 40.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Button1: TButton
+    Position.X = 569.000000000000000000
+    Position.Y = 48.000000000000000000
+    Size.Width = 32.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 54
+    Text = '++'
+    TextSettings.Trimming = None
+  end
+  object Label6: TLabel
+    Position.X = 353.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 100.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'EST CIVIL'
+    TabOrder = 52
+  end
+  object Label7: TLabel
+    Position.X = 461.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 49.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'TIPO'
+    TabOrder = 51
+  end
+  object Label8: TLabel
+    StyledSettings = [Family, Style, FontColor]
+    Position.X = 609.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 24.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 10.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = 'DIA'
+    TabOrder = 50
+  end
+  object Label9: TLabel
+    StyledSettings = [Family, Style, FontColor]
+    Position.X = 641.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 24.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 10.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = 'M'#202'S'
+    TabOrder = 49
+  end
+  object Label10: TLabel
+    StyledSettings = [Family, Style, FontColor]
+    Position.X = 673.000000000000000000
+    Position.Y = 31.000000000000000000
+    Size.Width = 40.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Size = 10.000000000000000000
+    TextSettings.HorzAlign = Center
+    Text = 'ANO'
+    TabOrder = 48
+  end
+  object Label11: TLabel
+    Position.X = 609.000000000000000000
+    Position.Y = 15.000000000000000000
+    Size.Width = 104.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    TextSettings.HorzAlign = Center
+    Text = 'ANIVERS'#193'RIO'
+    TabOrder = 47
+  end
+  object Edit9: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 17
+    Position.X = 8.000000000000000000
+    Position.Y = 144.000000000000000000
+    Size.Width = 273.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label12: TLabel
+    Position.X = 8.000000000000000000
+    Position.Y = 126.000000000000000000
+    Size.Width = 273.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'BAIRRO'
+    TabOrder = 44
+  end
+  object Edit10: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 7
+    Position.X = 289.000000000000000000
+    Position.Y = 144.000000000000000000
+    Size.Width = 272.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label13: TLabel
+    Position.X = 289.000000000000000000
+    Position.Y = 126.000000000000000000
+    Size.Width = 272.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CIDADE'
+    TabOrder = 33
+  end
+  object Edit11: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 6
+    Position.X = 569.000000000000000000
+    Position.Y = 144.000000000000000000
+    Size.Width = 40.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label14: TLabel
+    Position.X = 569.000000000000000000
+    Position.Y = 126.000000000000000000
+    Size.Width = 40.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'UF'
+    TabOrder = 31
+  end
+  object Edit12: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 5
+    Text = '____-____-________'
+    Position.X = 617.000000000000000000
+    Position.Y = 144.000000000000000000
+    Size.Width = 96.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label15: TLabel
+    Position.X = 617.000000000000000000
+    Position.Y = 126.000000000000000000
+    Size.Width = 96.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CEP'
+    TabOrder = 27
+  end
+  object Edit13: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 11
+    Position.X = 8.000000000000000000
+    Position.Y = 192.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label16: TLabel
+    Position.X = 8.000000000000000000
+    Position.Y = 174.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'CPF/CNPJ'
+    TabOrder = 40
+  end
+  object Edit14: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 10
+    Position.X = 185.000000000000000000
+    Position.Y = 192.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label17: TLabel
+    Position.X = 185.000000000000000000
+    Position.Y = 174.000000000000000000
+    Size.Width = 169.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'RG/INSC EST'
+    TabOrder = 32
+  end
+  object Edit15: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 9
+    Position.X = 362.000000000000000000
+    Position.Y = 192.000000000000000000
+    Size.Width = 231.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label18: TLabel
+    Position.X = 362.000000000000000000
+    Position.Y = 174.000000000000000000
+    Size.Width = 231.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Outros Documento(s)'
+    TabOrder = 30
+  end
+  object Edit16: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 8
+    Text = 'R$0,00'
+    Position.X = 601.000000000000000000
+    Position.Y = 192.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label19: TLabel
+    Position.X = 601.000000000000000000
+    Position.Y = 174.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Renda'
+    TabOrder = 28
+  end
+  object ComboBox1: TComboBox
+    Position.X = 353.000000000000000000
+    Position.Y = 48.000000000000000000
+    TabOrder = 55
+  end
+  object ComboBox2: TComboBox
+    Position.X = 461.000000000000000000
+    Position.Y = 48.000000000000000000
+    TabOrder = 58
+  end
+  object FONTES: TGroupBox
+    Position.X = 8.000000000000000000
+    Position.Y = 222.000000000000000000
+    Size.Width = 433.000000000000000000
+    Size.Height = 67.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'FONTES'
+    TabOrder = 61
+  end
+  object Edit17: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 24
+    Position.X = 21.000000000000000000
+    Position.Y = 258.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit18: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 22
+    Position.X = 301.000000000000000000
+    Position.Y = 258.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit19: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 21
+    Position.X = 461.000000000000000000
+    Position.Y = 258.000000000000000000
+    Size.Width = 236.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Edit20: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 23
+    Position.X = 161.000000000000000000
+    Position.Y = 258.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label20: TLabel
+    Position.X = 21.000000000000000000
+    Position.Y = 239.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Comercial'
+    TabOrder = 37
+  end
+  object Label21: TLabel
+    Position.X = 161.000000000000000000
+    Position.Y = 239.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Res/Pessoal'
+    TabOrder = 35
+  end
+  object Label22: TLabel
+    Position.X = 301.000000000000000000
+    Position.Y = 239.000000000000000000
+    Size.Width = 132.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Outro fone'
+    TabOrder = 34
+  end
+  object Label23: TLabel
+    Position.X = 461.000000000000000000
+    Position.Y = 242.000000000000000000
+    Size.Width = 236.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = '1'#186' e-mail'
+    TabOrder = 62
+  end
+  object TGroupBox
+    Position.X = 449.000000000000000000
+    Position.Y = 222.000000000000000000
+    Size.Width = 264.000000000000000000
+    Size.Height = 67.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'email1'
+    TabOrder = 63
+  end
+  object Edit21: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 20
+    Position.X = 69.000000000000000000
+    Position.Y = 306.000000000000000000
+    Size.Width = 236.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label24: TLabel
+    Position.X = 17.000000000000000000
+    Position.Y = 309.000000000000000000
+    Size.Width = 53.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = '2'#186' e-mail'
+    TabOrder = 59
+  end
+  object TGroupBox
+    Position.X = 8.000000000000000000
+    Position.Y = 288.000000000000000000
+    Size.Width = 313.000000000000000000
+    Size.Height = 49.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'email2'
+    TabOrder = 60
+  end
+  object Edit22: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 19
+    Position.X = 373.000000000000000000
+    Position.Y = 305.000000000000000000
+    Size.Width = 260.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label25: TLabel
+    Position.X = 343.000000000000000000
+    Position.Y = 310.000000000000000000
+    Size.Width = 33.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Site'
+    TabOrder = 56
+  end
+  object site: TGroupBox
+    Position.X = 329.000000000000000000
+    Position.Y = 288.000000000000000000
+    Size.Width = 313.000000000000000000
+    Size.Height = 49.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'site'
+    TabOrder = 57
+  end
+  object Edit23: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 16
+    Position.X = 19.000000000000000000
+    Position.Y = 384.000000000000000000
+    Size.Width = 265.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label26: TLabel
+    Position.X = 19.000000000000000000
+    Position.Y = 366.000000000000000000
+    Size.Width = 265.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'M'#227'e'
+    TabOrder = 43
+  end
+  object Edit24: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 15
+    Position.X = 292.000000000000000000
+    Position.Y = 384.000000000000000000
+    Size.Width = 265.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label27: TLabel
+    Position.X = 292.000000000000000000
+    Position.Y = 366.000000000000000000
+    Size.Width = 265.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Pai'
+    TabOrder = 41
+  end
+  object Edit25: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 13
+    Position.X = 83.000000000000000000
+    Position.Y = 414.000000000000000000
+    Size.Width = 355.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label28: TLabel
+    Position.X = 35.000000000000000000
+    Position.Y = 418.000000000000000000
+    Size.Width = 49.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'C'#244'njuge'
+    TabOrder = 38
+  end
+  object Edit26: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 14
+    Position.X = 565.000000000000000000
+    Position.Y = 384.000000000000000000
+    Size.Width = 143.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label29: TLabel
+    Position.X = 565.000000000000000000
+    Position.Y = 366.000000000000000000
+    Size.Width = 143.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Contato c/Pais'
+    TabOrder = 39
+  end
+  object Edit27: TEdit
+    Touch.InteractiveGestures = [LongTap, DoubleTap]
+    TabOrder = 12
+    Position.X = 565.000000000000000000
+    Position.Y = 414.000000000000000000
+    Size.Width = 143.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+  end
+  object Label30: TLabel
+    Position.X = 517.000000000000000000
+    Position.Y = 418.000000000000000000
+    Size.Width = 49.000000000000000000
+    Size.Height = 17.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Contato'
+    TabOrder = 36
+  end
+  object Familiares: TGroupBox
+    Position.X = 8.000000000000000000
+    Position.Y = 344.000000000000000000
+    Size.Width = 705.000000000000000000
+    Size.Height = 100.000000000000000000
+    Size.PlatformDefault = False
+    Text = 'Familiares'
+    TabOrder = 65
+  end
+  object TabControl1: TTabControl
+    Position.X = 8.000000000000000000
+    Position.Y = 452.000000000000000000
+    Size.Width = 558.000000000000000000
+    Size.Height = 140.000000000000000000
+    Size.PlatformDefault = False
+    TabIndex = 1
+    TabOrder = 66
+    TabPosition = PlatformDefault
+    Sizes = (
+      558s
+      114s
+      558s
+      114s)
+    object TabItem1: TTabItem
+      CustomIcon = <
+        item
+        end>
+      TextSettings.Trimming = None
+      IsSelected = False
+      Size.Width = 110.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Informa'#231#227'o Extra'
+    end
+    object TabItem2: TTabItem
+      CustomIcon = <
+        item
+        end>
+      TextSettings.Trimming = None
+      IsSelected = True
+      Size.Width = 141.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Conversa com Contato'
+    end
+  end
+  object Button2: TButton
+    Position.X = 574.000000000000000000
+    Position.Y = 560.000000000000000000
+    Size.Width = 134.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 68
+    Text = 'FECHAR'
+    TextSettings.Trimming = None
+  end
+  object Button3: TButton
+    Position.X = 574.000000000000000000
+    Position.Y = 530.000000000000000000
+    Size.Width = 134.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 67
+    Text = 'SALVAR'
+    TextSettings.Trimming = None
+  end
+  object CheckBox1: TCheckBox
+    Position.X = 579.000000000000000000
+    Position.Y = 480.000000000000000000
+    Size.Width = 118.000000000000000000
+    Size.Height = 26.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 69
+    Text = 'Compartilhar contato'
+    TextSettings.WordWrap = True
+  end
+end

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocorrência</title>
+</head>
+<style>
+
+body
+{
+    display: flex;
+    align-items: center; /*Centraliza verticalmente*/
+    justify-content: center; /*Centraliza horizontalmente*/
+    height: 100vh;
+    flex-direction: column; /*Empilha as divs verticalmente*/
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(0,0,0,1) 0%, rgba(0,130,157,1) 100%);
+    color: white;
+}
+
+
+
+input
+{
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    width: 300px;
+}
+
+.button
+{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px 20px;
+  background: #fff;
+  backface-visibility: hidden;
+  border-radius: .375rem;
+  border-style: solid;
+  border-width: .125rem;
+  box-sizing: border-box;
+  color: #212121;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Circular,Helvetica,sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.3;
+  padding: .875rem 1.125rem;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  transform: translateZ(0) scale(1);
+  transition: transform .2s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button:not(:disabled):hover {
+  transform: scale(1.05);
+}
+
+.button:not(:disabled):hover:active {
+  transform: scale(1.05) translateY(.125rem);
+}
+
+.button:focus {
+  outline: 0 solid transparent;
+}
+
+.button:focus:before {
+  content: "";
+  left: calc(-1*.375rem);
+  pointer-events: none;
+  position: absolute;
+  top: calc(-1*.375rem);
+  transition: border-radius;
+  user-select: none;
+}
+
+.button:focus:not(:focus-visible) {
+  outline: 0 solid transparent;
+}
+
+.button:focus:not(:focus-visible):before {
+  border-width: 0;
+}
+
+.button:not(:disabled):active {
+  transform: translateY(.125rem);
+}
+
+
+div
+{
+    background-color: white;
+    border-style: solid;
+    padding: 50px;
+    text-align: center;
+    margin: 10px 0; /*Espaço entre as divs*/
+    border-radius: 10px;
+    box-shadow: white 0px 0px 0px 3px;
+    background: rgb(0,130,157);
+background: linear-gradient(90deg, rgba(0,130,157,1) 0%, rgba(0,31,38,1) 100%, rgba(0,0,0,1) 100%);
+
+}
+
+</style>
+<body>
+
+<center>
+
+<div>
+    
+    <h1>OCORRÊNCIA</h1>
+
+    <form action="cadastro_ocorrencia.php" method="post">
+    
+        <input type="text" name="especificacao" placeholder="Espeficação da ocorrência:"><br>
+        <input type="date" name="data" placeholder="Data da ocorrência:"><br>
+        <input type="text" name="hora_ocorrencia" placeholder="O horario da ocorrência"><br>
+        <input type="text" name="local" placeholder="Onde aconteceu:"><br>
+        <input type="text" name="tipo_ocorrencia" placeholder="Tipo da ocorrência:"><br>
+        <input type="text" name="punicao" placeholder="Punição:"><br>
+        <input type="text" name="atendimento" placeholder="Atendente responsável:"><br>
+        <input type="text" name="nome_aluno" placeholder="Nome do aluno(a):"><br>
+        <input type="text" name="turma" placeholder="Turma do aluno(a):"><br>
+        <input type="text" name="gravidade" placeholder="Qual é a gravidade da ocorrência:"><br>
+
+        <input type="submit" class="button" value="ENVIAR">
+  
+    </form>
+
+</div>
+
+</center>
+</body>
+</html>

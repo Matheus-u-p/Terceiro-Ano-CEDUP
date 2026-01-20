@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FingerPass</title>
+    <link rel="icon" type="image/png" href="../img/FingerPass.png">
+    <link rel="stylesheet" href="../style/login.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <h1>Login</h1>
+            <p>Acesse o sistema FingerPass</p>
+        </div>
+        
+        <form action="autentica.php" method="post" class="login-form">
+            <div class="input-group">
+                <input type="text" name="email" placeholder="Digite seu email" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <button type="submit" class="login-btn">ENTRAR</button>
+        </form>
+    </div>
+</body>
+</html>

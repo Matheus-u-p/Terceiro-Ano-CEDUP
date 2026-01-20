@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOE</title>
+</head>
+<style>
+
+body
+{
+    display: flex;
+    align-items: center; /*Centraliza verticalmente*/
+    justify-content: center; /*Centraliza horizontalmente*/
+    height: 100vh;
+    flex-direction: column; /*Empilha as divs verticalmente*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input
+{
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    width: 300px;
+}
+
+button
+{
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+div
+{
+    background-color: white;
+    border-color: black;
+    border-style: solid;
+    padding: 50px;
+    text-align: center;
+    margin: 10px 0; /*Espaço entre as divs*/
+    border-radius: 10px;
+}
+
+</style>
+<body>
+
+<center>
+
+<div>
+    
+    <h1>SOE</h1>
+
+    <form action="cadastro_aluno.php" method="post">
+    
+        <input type="text" name="nome" placeholder="Digite seu Nome:"><br>
+        <input type="text" name="cpf" placeholder="Digite seu CPF:"><br>
+        <input type="date" name="data_nasc" placeholder="Digite sua Data de Nascimento:"><br>
+        <input type="text" name="email" placeholder="Digite seu Email:"><br>
+        <input type="text" name="telefone" placeholder="Digite seu Telefone:"><br>
+        <input type="text" name="endereco" placeholder="Digite seu Endereco:"><br>
+        <input type="text" name="complemento" placeholder="Digite o complemento:"><br>
+        <input type="text" name="sexo" placeholder="Digite seu Sexo(M/F):"><br>
+        <input type="text" name="pcd" placeholder="Você é PCD(S/N):"><br>
+
+        <input type="submit" value="ENVIAR">
+  
+    </form>
+
+</div>
+
+</center>
+</body>
+</html>

@@ -1,0 +1,174 @@
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/
+
+body { /*Corpo*/
+  margin: 0; /*Margem 0*/
+  font-family: Arial, sans-serif; /*Define a fonte das letras*/
+  background-color: #1e1e1e; /*Cor do fundo*/
+}
+
+.barra_lateral { /*Barra lateral*/
+  height: 100vh; /*Altura total da tela*/
+  width: 200px; /*Largura de 200 pixels*/
+  position: fixed; /*Posição fixa*/
+  top: 0; /*0 distancia do topo(encostado no topo)*/
+  left: 0; /*0 distancia da esquerda (encostada a esquerda*/
+  background-color: #111111; /*cor da barra*/
+  padding-top: 60px; /*espaçamento de 60px na parte superior*/
+  color: #f0f0f0; /*Cor das letras*/
+}
+
+.barra_lateral h2 { /*h2 da barra lateral*/
+  padding: 15px 20px; /*distancia para os outros componentes dentro da barra*/
+}
+
+.barra_lateral a { /*a(link) da barra lateral*/
+  display: block; /*Um em baixo do outro*/
+  color: #f0f0f0; /*Cor das letras*/
+  padding: 15px 20px; /*distancia para os outros componentes dentro da barra*/
+  text-decoration: none; /*texto sem decoração*/
+  font-size: 18px; /*Tamanho da letra*/
+}
+
+.barra_lateral a:hover { /*Ao passar o cursor*/
+  background-color: #444444; /*Cor do fundo*/
+}
+
+
+.barra_superior { /*Barra superior*/
+  position: fixed; /*Posição fixa no topo*/
+  top: 0; /*Distancia do topo*/
+  left: 200px; /*Distancia da esquerda*/
+  right: 0;/*distancia da direita*/
+  height: 90px; /*Altura*/
+  background-color: #2a2a2a; /*Cor do fundo*/
+  color: #f0f0f0; /*Cor do texto*/
+  display: flex; /*Lado a lado*/
+  align-items: center; /*Alinhado ao centro*/
+  justify-content: space-between; /*Espaço entre os elementos(Um para direita e outro para esquerda)*/
+  padding: 0 20px; /*Espaçamento*/
+  box-sizing: border-box; /*Faz com que o padding não aumente a largura da borda*/
+  font-size: 20px; /*Tamanho da letra*/
+  font-weight: bold; /*Negrito*/
+  z-index: 1000; /*Ficar a frente de outros elementos*/
+}
+
+.titulo_topo { /*Titulo*/
+  font-size: 24px; /*Tamanho da fonte*/
+}
+
+.btn_contato { /*Botão contato*/
+  color: #f0f0f0; /*Cor do texto*/
+  text-decoration: none; /*Sem decoração*/
+  padding: 10px 20px; /*Espaçamento*/
+  background-color: #444; /*Cor do fundo*/
+  border-radius: 5px; /*Curvatura da borda*/
+  transition: background 0.3s; /*Transição da cor do hover*/
+}
+
+.btn_contato:hover { /*Ao passar o cursor*/
+  background-color: #666; /*Cor do fundo*/
+}
+
+.botoes_topo { /*Botoes na parte de cima*/
+  display: flex; /*Lado a lado*/
+  gap: 10px; /*Distancia entre eles*/
+}
+
+
+.conteudo { /*Conteúdo principal*/
+  background-color: #1e1e1e; /*Cor do fundo*/
+  margin-left: 200px; /*Margem da esquerda*/
+  margin-top: 60px; /*Margem em cima*/
+  padding: 20px; /*espaçamento*/
+  text-align: center;  /*Texto alinhado ao centro*/
+  color: #ffffff; /*Cor do texto*/
+}
+
+.produto { /*Div com informações do produto*/
+  background-color: #2e2e2e; /*Cor do fundo*/
+  text-align: center; /*Texto alinhado ao centro*/
+  border: solid #888888 2px; /*Borda de 2px*/
+  width: 380px; /*Largura*/
+  height: 1000px; /*Altura*/
+  border-radius: 15px; /*Curvatura da borda*/
+  color: #f0f0f0; /*Cor do texto*/
+  margin: 10px 1px; /*Margem*/
+  padding: 20px; /*Espaçamento*/
+}
+
+.produto img { /*img do produto*/
+  width: 350px; /*Largura*/
+  border: solid #888888 2px; /*Borda de 2 px*/
+  border-radius: 10px; /*Curvatura da borda*/
+}
+
+.produto p { /*texto do produto*/
+  text-align: justify; /*Testo justificado*/
+}
+
+.contato {
+  background-color: #2e2e2e; /*Cor do fundo*/
+  text-align: center; /*Texto alinhado ao centro*/
+  border: solid #888888 2px; /*Borda de 2px*/
+  width: 500px; /*Largura*/
+  height: 200px; /*Altura*/
+  border-radius: 15px; /*Curvatura da borda*/
+  color: #f0f0f0; /*Cor do texto*/
+  margin: 10px 10px; /*Margem*/
+  padding: 20px; /*Espaçamento*/
+}
+
+.adicionar { /*Botão adicionar ao carrinho*/
+  color: #f0f0f0; /*Cor do texto*/
+  text-decoration: none; /*texto sem decoração*/
+  border: none; /*Sem borda*/
+  padding: 10px 20px; /*Espaçamento*/
+  background-color: rgb(48, 135, 234); /*Cor do fundo*/
+  border-radius: 5px; /*Curvatura da borda*/
+  transition: background 0.3s; /*Transição da cor do hover*/
+}
+
+.adicionar:hover { /*Ao passar o cursor*/
+  background-color: #666; /*Cor do fundo*/
+}
+
+.avaliacao { /*Avaliação em estrelas*/
+  margin-bottom: 20px; /*Margem em cima*/
+}
+
+.valor { /*Div valor*/
+  background-color: #2e2e2e; /*Cor do fundo*/
+  text-align: center; /*texto alinhado ao centro*/
+  border: solid #888888 2px; /*Borda de 2px*/
+  width: 380px; /*Largura*/
+  height: 1000px; /*Altura*/
+  border-radius: 15px; /*Curvatura da borda*/
+  color: #f0f0f0; /*Cor do texto*/
+  margin: 20px 1px; /*margem*/
+  padding: 20px; /*Espaçamento*/
+}
+
+.comprar { /*Botão comprar*/
+  color: #f0f0f0; /*Cor do texto*/
+  border: none; /*Sem borda*/
+  padding: 10px 20px; /*Espaçamento do botão*/
+  background-color: rgb(48, 135, 234); /*Cor do fundo*/
+  border-radius: 5px; /*Curvatura da borda*/
+  transition: background 0.3s; /*Transição da cor do hover*/
+  width: 200px; /*Largura de 200px*/
+  font-size: 20px; /*Tamanho do texto*/
+}
+
+.comprar:hover { /*Ao passar o cursor*/
+  background-color: #666; /*Cor do fundo*/
+}
+
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/

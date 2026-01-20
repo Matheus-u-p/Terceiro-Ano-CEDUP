@@ -1,0 +1,213 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Form1'
+  ClientHeight = 620
+  ClientWidth = 835
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object TabControl1: TTabControl
+    Position.X = 17.000000000000000000
+    Position.Y = 32.000000000000000000
+    Size.Width = 753.000000000000000000
+    Size.Height = 529.000000000000000000
+    Size.PlatformDefault = False
+    TabIndex = 0
+    TabOrder = 1
+    TabPosition = PlatformDefault
+    Sizes = (
+      753s
+      503s
+      753s
+      503s
+      753s
+      503s
+      753s
+      503s
+      753s
+      503s
+      753s
+      503s)
+    object TabItem1: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = True
+      Size.Width = 71.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Principais'
+      object Label1: TLabel
+        Position.X = 16.000000000000000000
+        Position.Y = 22.000000000000000000
+        Text = 'Empresa:'
+        TabOrder = 3
+      end
+      object Label2: TLabel
+        Position.X = 320.000000000000000000
+        Position.Y = 22.000000000000000000
+        Text = 'Terminal de caixa'
+        TabOrder = 0
+      end
+      object ComboEdit2: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 4
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 'CAIXA 001'
+        Position.X = 320.000000000000000000
+        Position.Y = 38.000000000000000000
+        Size.Width = 169.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object Label3: TLabel
+        Position.X = 16.000000000000000000
+        Position.Y = 68.000000000000000000
+        Text = 'Impressora fiscal'
+        TabOrder = 2
+      end
+      object ComboEdit1: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 6
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 'ALBERTEDE.COM'
+        Position.X = 16.000000000000000000
+        Position.Y = 38.000000000000000000
+        Size.Width = 296.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object ComboEdit3: TComboEdit
+        Touch.InteractiveGestures = [LongTap, DoubleTap]
+        TabOrder = 5
+        ItemHeight = 19.000000000000000000
+        ItemIndex = -1
+        Text = 
+          '38 | 19 | 01 | IF  |                SWEDA        |         IF ST' +
+          '200          |   01.00.01       |1|1|SIM|SIM'
+        Position.X = 16.000000000000000000
+        Position.Y = 86.000000000000000000
+        Size.Width = 473.000000000000000000
+        Size.Height = 22.000000000000000000
+        Size.PlatformDefault = False
+      end
+      object Label4: TLabel
+        Position.X = 24.000000000000000000
+        Position.Y = 76.000000000000000000
+        Text = 'Impressora fiscal'
+        TabOrder = 1
+      end
+    end
+    object TabItem2: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 139.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Posi'#231#227'o/Componentes'
+    end
+    object TabItem3: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 124.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Formas/Pagamento'
+    end
+    object TabItem4: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 61.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Balan'#231'a'
+    end
+    object TabItem5: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 65.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Diversos'
+    end
+    object TabItem6: TTabItem
+      CustomIcon = <
+        item
+        end>
+      IsSelected = False
+      Size.Width = 86.000000000000000000
+      Size.Height = 26.000000000000000000
+      Size.PlatformDefault = False
+      StyleLookup = ''
+      TabOrder = 0
+      Text = 'Arquivos INI'
+    end
+  end
+  object Button1: TButton
+    Position.X = 17.000000000000000000
+    Position.Y = 569.000000000000000000
+    Size.Width = 120.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 6
+    Text = 'Reconectar ECF'
+  end
+  object Button2: TButton
+    Position.X = 209.000000000000000000
+    Position.Y = 569.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 5
+    Text = 'Desconectar ECF'
+  end
+  object Button3: TButton
+    Position.X = 365.000000000000000000
+    Position.Y = 569.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 4
+    Text = 'Config. Conex'#245'es'
+  end
+  object Button4: TButton
+    Position.X = 513.000000000000000000
+    Position.Y = 569.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    Text = 'Salvar (F12)'
+  end
+  object Button5: TButton
+    Position.X = 657.000000000000000000
+    Position.Y = 569.000000000000000000
+    Size.Width = 112.000000000000000000
+    Size.Height = 22.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 2
+    Text = 'Sair'
+  end
+end

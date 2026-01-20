@@ -1,0 +1,388 @@
+object frmMain: TfrmMain
+  Left = 0
+  Top = 0
+  Caption = 'AQUILITE - Cadastro de Produtos'
+  ClientHeight = 720
+  ClientWidth = 1000
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object pnlMain: TPanel
+    Align = Client
+    Size.Width = 1000.000000000000000000
+    Size.Height = 720.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object lblIdentificacao: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 16.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Identifica'#231#227'o do Produto'
+    end
+    object edtCodigo: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '000005'
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Position.X = 16.000000000000000000
+      Position.Y = 36.000000000000000000
+      Size.Width = 673.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblProduto: TLabel
+      StyledSettings = [Family, FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 76.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 20.000000000000000000
+      TextSettings.Font.StyleExt = {00090000000000000004000000}
+      Text = 'Produto'
+    end
+    object lblDadosBasicos: TLabel
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 8.000000000000000000
+      Position.Y = 104.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Dados B'#225'sicos '
+    end
+    object Z: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 200.000000000000000000
+      Position.Y = 152.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblUnidade: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 196.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Unidade'
+    end
+    object lblApresentacao: TLabel
+      Position.X = 121.000000000000000000
+      Position.Y = 196.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Apresenta'#231#227'o'
+    end
+    object edtApresentacao: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 121.000000000000000000
+      Position.Y = 224.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblComissao: TLabel
+      Position.X = 279.000000000000000000
+      Position.Y = 200.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Comiss'#227'o'
+    end
+    object edtComissao: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,00'
+      Position.X = 279.000000000000000000
+      Position.Y = 228.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblCodigoBarras: TLabel
+      Position.X = 437.000000000000000000
+      Position.Y = 200.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'C'#243'digo de Barras'
+    end
+    object edtCodigoBarras: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Position.X = 437.000000000000000000
+      Position.Y = 228.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblValoresVarejo: TLabel
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 16.000000000000000000
+      Position.Y = 256.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Valores de Varejo'
+    end
+    object lblValorCompra: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 284.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Valor de Compra'
+    end
+    object edtValorCompra: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 16.000000000000000000
+      Position.Y = 312.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblCustoOp: TLabel
+      Position.X = 174.000000000000000000
+      Position.Y = 284.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Custo Op.'
+    end
+    object edtCustoOp: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 174.000000000000000000
+      Position.Y = 312.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblMargemLucro: TLabel
+      Position.X = 332.000000000000000000
+      Position.Y = 284.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Margem Lucro'
+    end
+    object edtMargemLucro: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 332.000000000000000000
+      Position.Y = 312.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblValorVista: TLabel
+      Position.X = 490.000000000000000000
+      Position.Y = 284.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Valor a Vista'
+    end
+    object edtValorVista: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 490.000000000000000000
+      Position.Y = 312.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblDesconto: TLabel
+      Position.X = 648.000000000000000000
+      Position.Y = 284.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Desconto'
+    end
+    object edtDesconto: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,00'
+      Position.X = 648.000000000000000000
+      Position.Y = 312.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblPromocao: TLabel
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 690.000000000000000000
+      Position.Y = 352.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      Text = 'Promo'#231#227'o'
+    end
+    object lblPosicaoEstoque: TLabel
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 16.000000000000000000
+      Position.Y = 360.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Posi'#231#227'o do Estoque'
+    end
+    object lblEstoqueMinimo: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 396.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Estoque M'#237'nimo'
+    end
+    object edtEstoqueMinimo: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 16.000000000000000000
+      Position.Y = 424.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblEstoqueMaximo: TLabel
+      Position.X = 174.000000000000000000
+      Position.Y = 396.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Estoque M'#225'ximo'
+    end
+    object edtEstoqueMaximo: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 174.000000000000000000
+      Position.Y = 424.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblUltAumento: TLabel
+      Position.X = 332.000000000000000000
+      Position.Y = 396.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = #218'lt Aumento'
+    end
+    object edtUltAumento: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '/'
+      Position.X = 332.000000000000000000
+      Position.Y = 424.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblValPromocao: TLabel
+      Position.X = 490.000000000000000000
+      Position.Y = 396.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Val. Promo'#231#227'o'
+    end
+    object edtValPromocao: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '/'
+      Position.X = 490.000000000000000000
+      Position.Y = 424.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object lblVhPromocao: TLabel
+      Position.X = 690.000000000000000000
+      Position.Y = 380.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Vh Promo'#231#227'o'
+    end
+    object edtVhPromocao: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      Text = '0,000'
+      Position.X = 690.000000000000000000
+      Position.Y = 408.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object btnSalvar: TButton
+      Position.X = 700.000000000000000000
+      Position.Y = 600.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Salvar'
+      TextSettings.Trimming = None
+      OnClick = btnSalvarClick
+    end
+    object btnCancelar: TButton
+      Position.X = 840.000000000000000000
+      Position.Y = 600.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Cancelar'
+      TextSettings.Trimming = None
+      OnClick = btnCancelarClick
+    end
+    object Edit1: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 0
+      Position.X = 16.000000000000000000
+      Position.Y = 224.000000000000000000
+      Size.Width = 97.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Label1: TLabel
+      Position.X = 16.000000000000000000
+      Position.Y = 124.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Descricao'
+      TabOrder = 2
+    end
+    object Edit2: TEdit
+      Touch.InteractiveGestures = [LongTap, DoubleTap]
+      TabOrder = 3
+      Position.X = 16.000000000000000000
+      Position.Y = 152.000000000000000000
+      Size.Width = 158.000000000000000000
+      Size.Height = 24.000000000000000000
+      Size.PlatformDefault = False
+    end
+    object Label2: TLabel
+      Position.X = 200.000000000000000000
+      Position.Y = 124.000000000000000000
+      Size.Width = 150.000000000000000000
+      Size.Height = 20.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.StyleExt = {00070000000000000004000000}
+      Text = 'Nome reduzido'
+      TabOrder = 1
+    end
+  end
+end

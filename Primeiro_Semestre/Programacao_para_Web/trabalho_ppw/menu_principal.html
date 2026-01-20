@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+</head>
+<style>
+
+body
+{
+    display: flex;
+    align-items: center; /*Centraliza verticalmente*/
+    justify-content: center; /*Centraliza horizontalmente*/
+    height: 100vh;
+    flex-direction: column; /*Empilha as divs verticalmente*/
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: gold;
+}
+
+input
+{
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    width: 300px;
+    cursor: pointer;
+    color: black;
+    background-color: white;
+}
+
+input:hover{
+    background-color: #252525;
+    color: white;
+    transform: scale(1.1);
+}
+
+input:focus {
+  transform: scale(1.2);
+}
+
+div
+{
+    background-color: grey;
+    border-color: black;
+    border-style: solid;
+    padding: 50px;
+    text-align: center;
+    margin: 10px 0; /*Espaço entre as divs*/
+    border-radius: 10px;
+
+}
+
+h1, h4{    
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+</style>
+<body>
+    <h1 align="center">Página Inicial</h1>
+    <h4 align="center">Página para controle no SOE</h4>
+
+    <div id="alunos">
+        <h2 align="center">Alunos</h2>
+
+        <form action="form_cadastro.html" method="post">
+            <input type="submit" value="Cadastrar um novo aluno">
+          </form>
+
+        <form action="listar_aluno.php" method="post">
+            <input type="submit" value="Listar os alunos">
+          </form>
+
+    </div>
+
+    <div id="ocorrencias">
+
+        <h2 align="center">Ocorrências</h2>
+
+        <form action="form_ocorrencia.html" method="post">
+            <input type="submit" value="Cadastrar uma nova ocorrência">
+          </form>
+
+        <form action="listar_ocorrencia.php" method="post">
+            <input type="submit" value="Listar as ocorrências">
+          </form>
+
+    </div>
+
+</body>
+</html>

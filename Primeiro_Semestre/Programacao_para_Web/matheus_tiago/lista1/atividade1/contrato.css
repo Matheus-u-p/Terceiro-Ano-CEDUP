@@ -1,0 +1,29 @@
+body{
+
+    display: flex;
+    align-items: center; /*Centraliza verticalmente*/
+    justify-content: center; /*Centraliza horizontalmente*/
+    height: 100vh;
+    flex-direction: column; /*Empilha as divs verticalmente*/
+    font-family:monospace;
+    background-color: cyan;
+
+}
+
+input{
+
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+
+}
+
+#butao:hover{
+    background-color:black;
+    color: white;
+}
+
+h1{
+    font-family: sans-serif;
+}

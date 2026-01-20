@@ -1,0 +1,36 @@
+body{
+
+    display: flex;
+    align-items: center; /*Centraliza verticalmente*/
+    justify-content: center; /*Centraliza horizontalmente*/
+    height: 100vh;
+    flex-direction: column; /*Empilha as divs verticalmente*/
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+input, button{
+
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#caixa{
+
+    background-color: white;
+    border-color: black;
+    border-style: solid;
+    padding: 50px;
+    text-align: center;
+    margin: 10px 0; /*Espaço entre as divs*/
+    border-radius: 10px;
+
+}
+
+#butao:hover{
+    background-color:black;
+    color: white;
+}

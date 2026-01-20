@@ -1,0 +1,69 @@
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/
+
+body { /*Corpo*/
+  font-family: Arial, sans-serif; /*Tipo de fonte*/
+  background-color: #1e1e1e; /*cor do fundo*/
+  display: flex; /*Flexivel*/
+  justify-content: center; /*Ao centro*/
+  align-items: center; /*Ao centro*/
+  height: 100vh; /*Toda a tela*/
+}
+
+.login { /*div com elementos*/
+  background-color: #2e2e2e; /*cor do fundo*/
+  padding: 40px; /*espaçamento*/
+  border-radius: 15px; /*Curvatura da borda*/
+  width: 400px; /*Largura*/
+  text-align: center; /*Ao centro*/
+  color: #f0f0f0; /*Cor do texto*/
+}
+
+p { /*Texto*/
+  font-size: 30px; /*Tamanho da letra*/
+}
+
+input { /*caixa de texto*/
+  width: 300px; /*Largura*/
+  padding: 12px; /*Espaçamento*/
+  margin: 10px auto; /*Margem*/
+  background-color: #1e1e1e; /*cor do fundo*/
+  border: 1px solid #888; /*Borda de 1 px*/
+  border-radius: 8px; /*Curvatura da borda*/
+  color: #fff; /*Cor do texto*/
+  font-size: 16px; /*Tamanho do texto*/
+}
+
+input::placeholder { /*Placeholder da caixa de texto*/
+  color: #aaa; /*Cor do texto*/
+}
+
+button { /*Botão*/
+  width: 300px; /*Largura*/
+  padding: 12px; /*Espaçamento*/
+  background-color: #444; /*cor do fundo*/
+  color: #f0f0f0; /*Cor do texto*/
+  border: none; /*Sem borda*/
+  border-radius: 8px; /*Curvatura da borda*/
+  font-size: 16px; /*Tamanho do texto*/
+  cursor: pointer; /*Muda o cursor*/
+  transition: background 0.3s; /*Transição da cor do hover*/
+}
+
+button:hover { /*Ao passar o cursor*/
+  background-color: #666; /*Cor do fundo*/
+}
+
+#mensagem { /*Mensagem de erro ou redirecionamento*/
+  margin-top: 15px; /*Margem a cima*/
+  font-size: 10px; /*Tamanho do texto*/
+}
+
+/* 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+*/

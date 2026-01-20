@@ -1,0 +1,121 @@
+/* style/login.css */
+:root {
+    --primary-color: #4a6fa5;
+    --dark-bg: #121212;
+    --card-bg: #1e1e1e;
+    --input-bg: #2d2d2d;
+    --text-color: #e0e0e0;
+    --text-light: #b0b0b0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.login-header {
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.login-header h1 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.login-header p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.login-form {
+    padding: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    width: 100%; /* Garante que o grupo ocupe toda a largura */
+}
+
+.input-group input {
+    width: calc(100% - 2px); /* Subtrai a borda para não estourar */
+    padding: 12px 14px;
+    background-color: var(--input-bg);
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: var(--text-color);
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(74, 111, 165, 0.2);
+}
+
+.input-group input::placeholder {
+    color: var(--text-light);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #3a5a8c;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .login-container {
+        max-width: 100%;
+        border-radius: 0;
+    }
+    
+    .login-header, .login-form {
+        padding: 20px 15px;
+    }
+    
+    .input-group input {
+        padding: 10px 12px;
+    }
+    
+    .login-btn {
+        padding: 10px;
+    }
+}

@@ -1,0 +1,105 @@
+/* style/geral.css */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    font-weight: 500;
+    padding: 0 20px;
+}
+
+/* Mensagem de sucesso */
+h1:contains("sucesso") {
+    color: #4CAF50;
+}
+
+/* Mensagem de erro */
+h1:contains("Erro") {
+    color: #f44336;
+}
+
+/* Container de mensagem */
+.msg-container {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Botões */
+form.botao_voltar {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 30px;
+}
+
+form.botao_voltar input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: transparent;
+    border: 2px solid #4a6fa5;
+    color: #4a6fa5;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+form.botao_voltar input[type="submit"]:hover {
+    background-color: rgba(74, 111, 165, 0.1);
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+/* Ícones (caso queira adicionar) */
+.icone {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+
+.icone.sucesso {
+    color: #4CAF50;
+}
+
+.icone.erro {
+    color: #f44336;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    .msg-container {
+        padding: 30px 20px;
+    }
+    
+    form.botao_voltar input[type="submit"] {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    h1 {
+        font-size: 1.5em;
+    }
+}

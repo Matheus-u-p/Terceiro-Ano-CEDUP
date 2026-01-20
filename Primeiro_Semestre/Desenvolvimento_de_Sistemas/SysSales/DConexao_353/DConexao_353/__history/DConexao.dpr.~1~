@@ -1,0 +1,16 @@
+program DConexao;
+
+uses
+  System.StartUpCopy,
+  FMX.Forms,
+  UPrincipal in 'UPrincipal.pas' {FPrincipal},
+  UConexao in 'UConexao.pas' {FConexao: TDataModule};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.CreateForm(TFPrincipal, FPrincipal);
+  Application.CreateForm(TFConexao, FConexao);
+  Application.Run;
+end.

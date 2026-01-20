@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cinza"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="125dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Logo NexToDo"
+        android:src="@drawable/logo_nex_todo" />
+
+    <!-- Seção HOJE -->
+    <TextView
+        android:id="@+id/textViewHoje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HOJE"
+        android:textColor="@color/branco"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"
+        android:textAlignment="center"
+        android:fontFamily="@font/HappyMonkey"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/border_edittext1"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+    <!-- Linha superior (Título + Subtítulo) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Médico"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginRight="8dp"
+            android:fontFamily="@font/HappyMonkey"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cardiologista"
+            android:textColor="@color/branco"
+            android:textSize="14sp"
+            android:fontFamily="@font/HappyMonkey"/>
+    </LinearLayout>
+
+    <!-- Linha inferior (Data + Hora) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="09/05"
+            android:textColor="@color/branco"
+            android:layout_marginRight="16dp"
+            android:fontFamily="@font/HappyMonkey"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18:30"
+            android:textColor="@color/branco"
+            android:fontFamily="@font/HappyMonkey"/>
+    </LinearLayout>
+</LinearLayout>
+
+    <!-- Seção AMANHA -->
+    <TextView
+        android:id="@+id/textViewAmanha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AMANHA"
+        android:textColor="@color/branco"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"
+        android:textAlignment="center"
+        android:fontFamily="@font/HappyMonkey"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/border_edittext1"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <!-- Linha superior (Título + Subtítulo) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aniversário"
+                android:textColor="@color/branco"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginRight="8dp"
+                android:fontFamily="@font/HappyMonkey"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Festa do Guilherme"
+                android:textColor="@color/branco"
+                android:textSize="14sp"
+                android:fontFamily="@font/HappyMonkey"/>
+        </LinearLayout>
+
+        <!-- Linha inferior (Data + Hora) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10/05"
+                android:textColor="@color/branco"
+                android:layout_marginRight="16dp"
+                android:fontFamily="@font/HappyMonkey"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="19:30"
+                android:textColor="@color/branco"
+                android:fontFamily="@font/HappyMonkey"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Seção OUTROS -->
+    <TextView
+        android:id="@+id/textViewOutros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OUTROS"
+        android:textColor="@color/branco"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"
+        android:textAlignment="center"
+        android:fontFamily="@font/HappyMonkey"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/border_edittext1"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <!-- Linha superior (Título + Subtítulo) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jogo do Criciúma"
+                android:textColor="@color/branco"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginRight="8dp"
+                android:fontFamily="@font/HappyMonkey"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Criciúma x Volta Redonda"
+                android:textColor="@color/branco"
+                android:textSize="14sp"
+                android:fontFamily="@font/HappyMonkey"/>
+        </LinearLayout>
+
+        <!-- Linha inferior (Data + Hora) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="11/05"
+                android:textColor="@color/branco"
+                android:layout_marginRight="16dp"
+                android:fontFamily="@font/HappyMonkey"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="16:00"
+                android:textColor="@color/branco"
+                android:fontFamily="@font/HappyMonkey"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="310dp"
+        android:layout_height="65dp">
+
+        <Button
+            android:id="@+id/btnMais"
+            android:layout_width="150dp"
+            android:layout_height="62dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/border_button1"
+            android:text="Adicionar"
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:layout_marginRight="10dp"/>
+
+        <Button
+            android:id="@+id/btnConcluido"
+            android:layout_width="150dp"
+            android:layout_height="62dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/border_button1"
+            android:text="Concluídos"
+            android:textColor="@color/branco"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+</LinearLayout>

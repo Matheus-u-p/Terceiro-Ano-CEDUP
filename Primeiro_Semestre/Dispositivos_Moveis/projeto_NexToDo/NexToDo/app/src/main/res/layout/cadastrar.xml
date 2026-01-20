@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cinza"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="125dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Logo NexToDo"
+        android:src="@drawable/logo_nex_todo" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:textColor="@color/branco"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="REALIZE SEU CADASTRO"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/edtEmail"
+        android:layout_width="350dp"
+        android:layout_height="74dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/border_edittext1"
+        android:hint="Digite seu email:"
+        android:fontFamily="@font/HappyMonkey"
+        android:inputType="textEmailAddress"
+        android:textColorHint="@color/cinza"
+        android:minHeight="55dp"
+        android:padding="16dp"
+        />
+
+    <EditText
+        android:id="@+id/edtSenha"
+        android:layout_width="350dp"
+        android:layout_height="74dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/border_edittext1"
+        android:hint="Digite sua senha:"
+        android:fontFamily="@font/HappyMonkey"
+        android:inputType="textPassword"
+        android:textColorHint="@color/cinza"
+        android:minHeight="55dp"
+        android:padding="16dp"
+        />
+
+    <Button
+        android:id="@+id/btnCadastrar"
+        android:layout_width="178dp"
+        android:layout_height="62dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/border_button1"
+        android:text="Cadastrar"
+        android:fontFamily="@font/HappyMonkey"
+        android:textColor="@color/branco" />
+
+
+    <TextView
+        android:id="@+id/textConta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Já possui conta? Clique aqui"
+        android:fontFamily="@font/HappyMonkey"
+        android:textColor="@color/branco"
+        android:textSize="14sp" />
+
+</LinearLayout>
