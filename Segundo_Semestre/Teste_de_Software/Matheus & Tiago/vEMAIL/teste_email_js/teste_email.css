@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+input[type="email"] {
+  padding: 6px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-valid {
+  border-color: #2e7d32; /* verde */
+}
+
+.input-invalid {
+  border-color: #c62828; /* vermelho */
+}
+
+#icon {
+  margin-left: 6px;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #1976d2;
+  color: #fff;
+  cursor: pointer;
+}
+
+.msg {
+  margin-top: 8px;
+  font-weight: bold;
+}

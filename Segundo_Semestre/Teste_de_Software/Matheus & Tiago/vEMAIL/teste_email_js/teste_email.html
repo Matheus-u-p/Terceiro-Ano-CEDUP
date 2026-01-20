@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validador de E-mail</title>
+  <link rel="stylesheet" href="teste_email.css">
+</head>
+<body>
+  <form id="emailForm" novalidate>
+    <label for="email">Email</label>
+    
+    <!-- Container para input + ícone -->
+    <div class="input-container">
+      <input id="email" name="email" type="email"
+             placeholder="seu@exemplo.com" aria-describedby="help" required>
+      <span id="icon"></span>
+    </div>
+
+    <small id="help">Digite um e-mail no formato usuario@dominio.tld</small>
+    <button type="submit">Verificar</button>
+    <p id="message" class="msg" aria-live="polite"></p>
+  </form>
+
+  <script src="teste_email.js"></script>
+</body>
+</html>

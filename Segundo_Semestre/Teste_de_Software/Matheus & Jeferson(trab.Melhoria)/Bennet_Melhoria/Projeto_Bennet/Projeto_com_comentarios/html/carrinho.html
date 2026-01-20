@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho - Bennet Instrumentos</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <button class="theme-toggle" id="themeBtn">🌙</button>
+  <div class="loading" id="loading"><div class="spinner"></div></div>
+  <button class="btn-topo" id="btnTopo">↑</button>
+
+  <div class="barra_lateral">
+    <h2>Menu</h2>
+    <a href="produtos/violao.html">Violões</a>
+    <a href="produtos/guitarra.html">Guitarras</a>
+    <a href="produtos/contra.html">Contra-Baixos</a>
+    <a href="produtos/bateria.html">Baterias</a>
+    <a href="produtos/pedaleira.html">Pedaleiras</a>
+    <a href="produtos/audio.html">Aúdio Geral</a>
+    <a href="home.html">HOME</a>
+  </div>
+
+  <div class="barra_superior">
+    <div class="titulo_topo">
+      <h1>🎸 Bennet Instrumentos Musicais</h1>
+    </div>
+    <div class="botoes_topo">
+      <a href="contato.html" class="btn_contato">Contato</a>
+      <a href="home.html" class="btn_contato">Home</a>
+    </div>
+  </div>
+
+  <div class="conteudo">
+    <h2>Carrinho de Compras</h2>
+    
+    <div style="display: grid; grid-template-columns: 1fr 350px; gap: 30px; max-width: 1200px; margin: 30px auto;">
+      
+      <div>
+        <h3 style="margin-bottom: 20px; color: var(--accent);">Produtos no Carrinho</h3>
+        <div id="produtosCarrinho"></div>
+      </div>
+
+      <div class="produto" style="height: fit-content; position: sticky; top: 100px;">
+        <h2>Resumo do Pedido</h2>
+        <hr style="border: none; border-top: 1px solid var(--border); margin: 20px 0;">
+        <h3>Itens: <span id="totalItens">0</span></h3>
+        <h3 style="margin-top: 20px;">Subtotal:</h3>
+        <p id="subtotal" style="font-size: 20px; color: var(--accent); font-weight: bold;">R$ 0,00</p>
+        <h3 style="margin-top: 20px;">Frete:</h3>
+        <p style="font-size: 16px;">Grátis</p>
+        <hr style="border: none; border-top: 1px solid var(--border); margin: 20px 0;">
+        <h3>Total:</h3>
+        <p id="valorTotal" style="font-size: 24px; color: var(--accent); font-weight: bold;">R$ 0,00</p>
+        <button class="comprar" style="margin-top: 20px;">Realizar Compra</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="rodape">
+    <h2>Precisa de Ajuda?</h2>
+    <div class="rodape-conteudo">
+      <div class="rodape-secao">
+        <h3>📞 Telefone</h3>
+        <p>(48) 4002-8922</p>
+        <p style="font-size: 12px;">Segunda a sexta, 9h às 18h</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📍 Endereço</h3>
+        <p>Rua das Acácias, 154 – Centro</p>
+        <p>Maracajá – SC, 88880-000</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>✉️ Email</h3>
+        <p><a href="mailto:suporte@bennetinstrumentos.com.br">suporte@bennetinstrumentos.com.br</a></p>
+        <p style="font-size: 12px;">Dúvidas, trocas e devoluções</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📱 Redes Sociais</h3>
+        <p><a href="#">Instagram: @bennetinstrumentos</a></p>
+        <p><a href="#">Facebook: bennetinstrumentos</a></p>
+        <p><a href="#">YouTube: @bennetinstrumentos</a></p>
+      </div>
+    </div>
+  </div>
+
+<script src="../javascript/app.js"></script>
+<script src="../javascript/carrinho.js"></script>
+
+</body>
+
+</html>

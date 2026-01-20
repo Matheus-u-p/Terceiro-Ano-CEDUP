@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Bennet Instrumentos</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <button class="theme-toggle" id="themeBtn">🌙</button>
+  <div class="loading" id="loading"><div class="spinner"></div></div>
+  <button class="btn-topo" id="btnTopo">↑</button>
+
+  <div class="barra_lateral">
+    <h2>Menu</h2>
+    <a href="produtos/violao.html">Violões</a>
+    <a href="produtos/guitarra.html">Guitarras</a>
+    <a href="produtos/contra.html">Contra-Baixos</a>
+    <a href="produtos/bateria.html">Baterias</a>
+    <a href="produtos/pedaleira.html">Pedaleiras</a>
+    <a href="produtos/audio.html">Aúdio Geral</a>
+  </div>
+
+  <div class="barra_superior">
+    <div class="titulo_topo">
+      <h1>🎸 Bennet Instrumentos Musicais</h1>
+    </div>
+    <div class="botoes_topo">
+      <a href="contato.html" class="btn_contato">Contato</a>
+      <a href="carrinho.html" class="btn_contato">Carrinho</a>
+    </div>
+  </div>
+
+  <div class="conteudo">
+    <h2>Produtos Recomendados</h2>
+    
+    <div class="nav-produtos">
+      <button class="nav-btn active" data-categoria="todos">Todos</button>
+      <button class="nav-btn" data-categoria="violao">Violões</button>
+      <button class="nav-btn" data-categoria="guitarra">Guitarras</button>
+      <button class="nav-btn" data-categoria="contra">Contra-Baixos</button>
+      <button class="nav-btn" data-categoria="bateria">Baterias</button>
+      <button class="nav-btn" data-categoria="pedaleira">Pedaleiras</button>
+      <button class="nav-btn" data-categoria="audio">Áudio</button>
+    </div>
+
+    <div class="produtos-grid" id="produtosGrid"></div>
+  </div>
+
+  <div class="rodape">
+    <h2>Contato & Informações</h2>
+    <div class="rodape-conteudo">
+      <div class="rodape-secao">
+        <h3>📞 Telefone</h3>
+        <p>(48) 4002-8922</p>
+        <p style="font-size: 12px;">Segunda a sexta, 9h às 18h</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📍 Endereço</h3>
+        <p>Rua das Acácias, 154 – Centro</p>
+        <p>Maracajá – SC, 88880-000</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>✉️ Email</h3>
+        <p><a href="mailto:contato@bennetinstrumentos.com.br">contato@bennetinstrumentos.com.br</a></p>
+        <p><a href="mailto:suporte@bennetinstrumentos.com.br">suporte@bennetinstrumentos.com.br</a></p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📱 Redes Sociais</h3>
+        <p><a href="#">Instagram: @bennetinstrumentos</a></p>
+        <p><a href="#">Facebook: bennetinstrumentos</a></p>
+        <p><a href="#">YouTube: @bennetinstrumentos</a></p>
+      </div>
+    </div>
+  </div>
+
+<script src="../javascript/app_home.js"></script>
+
+</body>
+
+</html>

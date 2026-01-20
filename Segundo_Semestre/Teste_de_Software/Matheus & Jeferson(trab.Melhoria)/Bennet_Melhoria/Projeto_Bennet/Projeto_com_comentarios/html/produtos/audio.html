@@ -1,0 +1,113 @@
+<!-- 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Violões - Bennet Instrumentos</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+
+  <button class="theme-toggle" id="themeBtn">🌙</button>
+  <div class="loading" id="loading"><div class="spinner"></div></div>
+  <button class="btn-topo" id="btnTopo">↑</button>
+
+  <div class="barra_lateral">
+    <h2>Menu</h2>
+    <a href="violao.html">Violões</a>
+    <a href="guitarra.html">Guitarras</a>
+    <a href="contra.html">Contra-Baixos</a>
+    <a href="bateria.html">Baterias</a>
+    <a href="pedaleira.html">Pedaleiras</a>
+    <a href="audio.html">Aúdio Geral</a>
+    <a href="../home.html">HOME</a>
+  </div>
+
+  <div class="barra_superior">
+    <div class="titulo_topo">
+      <h1>🎸 Bennet Instrumentos Musicais</h1>
+    </div>
+    <div class="botoes_topo">
+      <a href="../contato.html" class="btn_contato">Contato</a>
+      <a href="../carrinho.html" class="btn_contato">Carrinho</a>
+    </div>
+  </div>
+
+  <div class="conteudo">
+    <h2 id="categoriaTitulo">Áudio Geral</h2>
+    <div class="produtos-grid" id="produtosGrid"></div>
+  </div>
+
+  <div class="rodape">
+    <h2>Contato & Informações</h2>
+    <div class="rodape-conteudo">
+      <div class="rodape-secao">
+        <h3>📞 Telefone</h3>
+        <p>(48) 4002-8922</p>
+        <p style="font-size: 12px;">Segunda a sexta, 9h às 18h</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📍 Endereço</h3>
+        <p>Rua das Acácias, 154 – Centro</p>
+        <p>Maracajá – SC, 88880-000</p>
+      </div>
+      <div class="rodape-secao">
+        <h3>✉️ Email</h3>
+        <p><a href="mailto:contato@bennetinstrumentos.com.br">contato@bennetinstrumentos.com.br</a></p>
+        <p><a href="mailto:suporte@bennetinstrumentos.com.br">suporte@bennetinstrumentos.com.br</a></p>
+      </div>
+      <div class="rodape-secao">
+        <h3>📱 Redes Sociais</h3>
+        <p><a href="#">Instagram: @bennetinstrumentos</a></p>
+        <p><a href="#">Facebook: bennetinstrumentos</a></p>
+        <p><a href="#">YouTube: @bennetinstrumentos</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../javascript/app.js"></script>
+  <script>
+    // Detecta qual página está aberta pelo nome do arquivo
+    const nomeArquivo = window.location.pathname.split('/').pop();
+    let categoriaPagina = 'violao';
+
+    if (nomeArquivo.includes('guitarra')) {
+      categoriaPagina = 'guitarra';
+      document.getElementById('categoriaTitulo').innerText = 'Guitarras';
+    } else if (nomeArquivo.includes('contra')) {
+      categoriaPagina = 'contra';
+      document.getElementById('categoriaTitulo').innerText = 'Contra-Baixos';
+    } else if (nomeArquivo.includes('bateria')) {
+      categoriaPagina = 'bateria';
+      document.getElementById('categoriaTitulo').innerText = 'Baterias';
+    } else if (nomeArquivo.includes('pedaleira')) {
+      categoriaPagina = 'pedaleira';
+      document.getElementById('categoriaTitulo').innerText = 'Pedaleiras';
+    } else if (nomeArquivo.includes('audio')) {
+      categoriaPagina = 'audio';
+      document.getElementById('categoriaTitulo').innerText = 'Áudio Geral';
+    }
+
+    // Renderiza os produtos da categoria
+    document.addEventListener('DOMContentLoaded', function() {
+      renderizarProdutos(categoriaPagina);
+    });
+  </script>
+
+</body>
+
+</html>
+
+<!-- 
+Matheus Uggioni Possamai
+Jeferson da Silva Benedet
+Turma: 3-53 
+-->
